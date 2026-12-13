@@ -1,0 +1,101 @@
+run,comparison,holds,values
+archive,"blocks: controls-only GBM lower than median, MedAE",True,0.2412 vs 0.8718
+archive,"blocks: controls-only GBM lower than physics, MedAE",True,0.2412 vs 1.5528
+archive,"blocks: controls-only GBM lower than gbm_ctrl_fd, MedAE",True,0.2412 vs 0.4050
+archive,"blocks: controls-only GBM lower than ridge_ctrl_fd, MedAE",True,0.2412 vs 0.7009
+archive,"blocks: controls-only GBM lower than hyb_gbm, MedAE",True,0.2412 vs 0.4487
+archive,"blocks: controls-only GBM lower than hyb_mlp, MedAE",True,0.2412 vs 0.3476
+archive,"blocks: controls-only GBM lower than median, P90AE",True,1.3112 vs 3.7675
+archive,"blocks: controls-only GBM lower than physics, P90AE",True,1.3112 vs 34.2823
+archive,"blocks: controls-only GBM lower than gbm_ctrl_fd, P90AE",True,1.3112 vs 1.6701
+archive,"blocks: controls-only GBM lower than ridge_ctrl_fd, P90AE",True,1.3112 vs 2.6352
+archive,"blocks: controls-only GBM lower than hyb_gbm, P90AE",True,1.3112 vs 2.0638
+archive,"blocks: controls-only GBM lower than hyb_mlp, P90AE",True,1.3112 vs 1.9399
+archive,"blocks: hyb_ridge does not improve on controls-only GBM, MedAE",True,1.0575 vs 0.2412
+archive,"blocks: hyb_gbm does not improve on controls-only GBM, MedAE",True,0.4487 vs 0.2412
+archive,"blocks: hyb_mlp does not improve on controls-only GBM, MedAE",True,0.3476 vs 0.2412
+archive,blocks: MAE of GBM residual and kNN below controls-only GBM,True,"hyb_gbm 65.6, knn 60.2, gbm_ctrl 68.4"
+archive,block5: MAE interval of hyb_gbm - controls-only GBM includes zero,True,"-2.8 [-14.6, 7.0]"
+archive,block5: MAE interval of knn_ctrl - controls-only GBM includes zero,True,"-8.1 [-27.1, 6.0]"
+archive,submitted: MAE interval of hyb_gbm - controls-only GBM excludes zero (lower),True,"-23.4 [-44.9, -5.9]"
+archive,speed: every model misses all 41,True,"[41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41]"
+archive,"all splits: ridge-type, physics-only and median models identify none",True,"{'block5': [0, 0, 0, 0, 0, 0], 'speed': [0, 0, 0, 0, 0, 0], 'setpoint': [0, 0, 0, 0, 0, 0], 'submitted': [0, 0, 0, 0, 0, 0]}"
+archive,"blocks, setpoint: other models identify 16 to 37 of 41",True,16 to 37
+archive,blocks: deterministic twin identifies none and gives 39 false alarms,True,"0 detected, 39 false"
+archive,all splits: every Q_align MAE at least tens of nm,True,min 39.7
+archive,"largest MAE is the MLP residual at withheld setpoints, mostly from three predictions",True,"largest ('setpoint', 'hyb_mlp'), top-3 share 0.81"
+runA,"blocks: controls-only GBM lower than median, MedAE",True,0.2412 vs 0.8718
+runA,"blocks: controls-only GBM lower than physics, MedAE",True,0.2412 vs 1.5528
+runA,"blocks: controls-only GBM lower than gbm_ctrl_fd, MedAE",True,0.2412 vs 0.4050
+runA,"blocks: controls-only GBM lower than ridge_ctrl_fd, MedAE",True,0.2412 vs 0.7009
+runA,"blocks: controls-only GBM lower than hyb_gbm, MedAE",True,0.2412 vs 0.4545
+runA,"blocks: controls-only GBM lower than hyb_mlp, MedAE",True,0.2412 vs 0.3532
+runA,"blocks: controls-only GBM lower than median, P90AE",True,1.3112 vs 3.7675
+runA,"blocks: controls-only GBM lower than physics, P90AE",True,1.3112 vs 34.2823
+runA,"blocks: controls-only GBM lower than gbm_ctrl_fd, P90AE",True,1.3112 vs 1.6701
+runA,"blocks: controls-only GBM lower than ridge_ctrl_fd, P90AE",True,1.3112 vs 2.6352
+runA,"blocks: controls-only GBM lower than hyb_gbm, P90AE",True,1.3112 vs 2.2877
+runA,"blocks: controls-only GBM lower than hyb_mlp, P90AE",True,1.3112 vs 1.7291
+runA,"blocks: hyb_ridge does not improve on controls-only GBM, MedAE",True,1.0613 vs 0.2412
+runA,"blocks: hyb_gbm does not improve on controls-only GBM, MedAE",True,0.4545 vs 0.2412
+runA,"blocks: hyb_mlp does not improve on controls-only GBM, MedAE",True,0.3532 vs 0.2412
+runA,blocks: MAE of GBM residual and kNN below controls-only GBM,True,"hyb_gbm 66.8, knn 60.2, gbm_ctrl 68.4"
+runA,block5: MAE interval of hyb_gbm - controls-only GBM includes zero,True,"-1.5 [-12.8, 7.9]"
+runA,block5: MAE interval of knn_ctrl - controls-only GBM includes zero,True,"-8.1 [-27.1, 6.0]"
+runA,submitted: MAE interval of hyb_gbm - controls-only GBM excludes zero (lower),True,"-21.1 [-41.0, -4.3]"
+runA,speed: every model misses all 41,True,"[41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41]"
+runA,"all splits: ridge-type, physics-only and median models identify none",True,"{'block5': [0, 0, 0, 0, 0, 0], 'speed': [0, 0, 0, 0, 0, 0], 'setpoint': [0, 0, 0, 0, 0, 0], 'submitted': [0, 0, 0, 0, 0, 0]}"
+runA,"blocks, setpoint: other models identify 16 to 37 of 41",True,21 to 37
+runA,blocks: deterministic twin identifies none and gives 39 false alarms,True,"0 detected, 39 false"
+runA,all splits: every Q_align MAE at least tens of nm,True,min 42.0
+runA,"largest MAE is the MLP residual at withheld setpoints, mostly from three predictions",True,"largest ('setpoint', 'hyb_mlp'), top-3 share 0.76"
+runB,"blocks: controls-only GBM lower than median, MedAE",True,0.2412 vs 0.8718
+runB,"blocks: controls-only GBM lower than physics, MedAE",True,0.2412 vs 1.5528
+runB,"blocks: controls-only GBM lower than gbm_ctrl_fd, MedAE",True,0.2412 vs 0.4050
+runB,"blocks: controls-only GBM lower than ridge_ctrl_fd, MedAE",True,0.2412 vs 0.7009
+runB,"blocks: controls-only GBM lower than hyb_gbm, MedAE",True,0.2412 vs 0.4545
+runB,"blocks: controls-only GBM lower than hyb_mlp, MedAE",True,0.2412 vs 0.3532
+runB,"blocks: controls-only GBM lower than median, P90AE",True,1.3112 vs 3.7675
+runB,"blocks: controls-only GBM lower than physics, P90AE",True,1.3112 vs 34.2823
+runB,"blocks: controls-only GBM lower than gbm_ctrl_fd, P90AE",True,1.3112 vs 1.6701
+runB,"blocks: controls-only GBM lower than ridge_ctrl_fd, P90AE",True,1.3112 vs 2.6352
+runB,"blocks: controls-only GBM lower than hyb_gbm, P90AE",True,1.3112 vs 2.2877
+runB,"blocks: controls-only GBM lower than hyb_mlp, P90AE",True,1.3112 vs 1.7291
+runB,"blocks: hyb_ridge does not improve on controls-only GBM, MedAE",True,1.0613 vs 0.2412
+runB,"blocks: hyb_gbm does not improve on controls-only GBM, MedAE",True,0.4545 vs 0.2412
+runB,"blocks: hyb_mlp does not improve on controls-only GBM, MedAE",True,0.3532 vs 0.2412
+runB,blocks: MAE of GBM residual and kNN below controls-only GBM,True,"hyb_gbm 66.8, knn 60.2, gbm_ctrl 68.4"
+runB,block5: MAE interval of hyb_gbm - controls-only GBM includes zero,True,"-1.5 [-12.8, 7.9]"
+runB,block5: MAE interval of knn_ctrl - controls-only GBM includes zero,True,"-8.1 [-27.1, 6.0]"
+runB,submitted: MAE interval of hyb_gbm - controls-only GBM excludes zero (lower),True,"-21.1 [-41.0, -4.3]"
+runB,speed: every model misses all 41,True,"[41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41]"
+runB,"all splits: ridge-type, physics-only and median models identify none",True,"{'block5': [0, 0, 0, 0, 0, 0], 'speed': [0, 0, 0, 0, 0, 0], 'setpoint': [0, 0, 0, 0, 0, 0], 'submitted': [0, 0, 0, 0, 0, 0]}"
+runB,"blocks, setpoint: other models identify 16 to 37 of 41",True,21 to 37
+runB,blocks: deterministic twin identifies none and gives 39 false alarms,True,"0 detected, 39 false"
+runB,all splits: every Q_align MAE at least tens of nm,True,min 42.0
+runB,"largest MAE is the MLP residual at withheld setpoints, mostly from three predictions",True,"largest ('setpoint', 'hyb_mlp'), top-3 share 0.76"
+runC,"blocks: controls-only GBM lower than median, MedAE",True,0.2412 vs 0.8718
+runC,"blocks: controls-only GBM lower than physics, MedAE",True,0.2412 vs 1.5528
+runC,"blocks: controls-only GBM lower than gbm_ctrl_fd, MedAE",True,0.2412 vs 0.4050
+runC,"blocks: controls-only GBM lower than ridge_ctrl_fd, MedAE",True,0.2412 vs 0.7009
+runC,"blocks: controls-only GBM lower than hyb_gbm, MedAE",True,0.2412 vs 0.4545
+runC,"blocks: controls-only GBM lower than hyb_mlp, MedAE",True,0.2412 vs 0.3532
+runC,"blocks: controls-only GBM lower than median, P90AE",True,1.3112 vs 3.7675
+runC,"blocks: controls-only GBM lower than physics, P90AE",True,1.3112 vs 34.2823
+runC,"blocks: controls-only GBM lower than gbm_ctrl_fd, P90AE",True,1.3112 vs 1.6701
+runC,"blocks: controls-only GBM lower than ridge_ctrl_fd, P90AE",True,1.3112 vs 2.6352
+runC,"blocks: controls-only GBM lower than hyb_gbm, P90AE",True,1.3112 vs 2.2877
+runC,"blocks: controls-only GBM lower than hyb_mlp, P90AE",True,1.3112 vs 1.7291
+runC,"blocks: hyb_ridge does not improve on controls-only GBM, MedAE",True,1.0613 vs 0.2412
+runC,"blocks: hyb_gbm does not improve on controls-only GBM, MedAE",True,0.4545 vs 0.2412
+runC,"blocks: hyb_mlp does not improve on controls-only GBM, MedAE",True,0.3532 vs 0.2412
+runC,blocks: MAE of GBM residual and kNN below controls-only GBM,True,"hyb_gbm 66.8, knn 60.2, gbm_ctrl 68.4"
+runC,block5: MAE interval of hyb_gbm - controls-only GBM includes zero,True,"-1.5 [-12.8, 7.9]"
+runC,block5: MAE interval of knn_ctrl - controls-only GBM includes zero,True,"-8.1 [-27.1, 6.0]"
+runC,submitted: MAE interval of hyb_gbm - controls-only GBM excludes zero (lower),True,"-21.1 [-41.0, -4.3]"
+runC,speed: every model misses all 41,True,"[41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41]"
+runC,"all splits: ridge-type, physics-only and median models identify none",True,"{'block5': [0, 0, 0, 0, 0, 0], 'speed': [0, 0, 0, 0, 0, 0], 'setpoint': [0, 0, 0, 0, 0, 0], 'submitted': [0, 0, 0, 0, 0, 0]}"
+runC,"blocks, setpoint: other models identify 16 to 37 of 41",True,21 to 37
+runC,blocks: deterministic twin identifies none and gives 39 false alarms,True,"0 detected, 39 false"
+runC,all splits: every Q_align MAE at least tens of nm,True,min 42.0
+runC,"largest MAE is the MLP residual at withheld setpoints, mostly from three predictions",True,"largest ('setpoint', 'hyb_mlp'), top-3 share 0.76"

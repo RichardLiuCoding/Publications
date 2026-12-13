@@ -11,7 +11,7 @@ import json
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
-CODE_DIRS = {'codes', 'revision_2026-09', 'environment', 'metadata', 'tests', 'DT-SPM_colab'}
+CODE_DIRS = {'codes', 'revision_2026-09', 'revision_2026-12', 'environment', 'metadata', 'tests', 'DT-SPM_colab'}
 IGNORE = {'__pycache__', '.ipynb_checkpoints', '.git', '.venv'}
 DATA_METADATA = {'array_inventory.json', 'data_record_draft.json',
                  'figure_sources.csv', 'submission_tables.json'}
@@ -78,7 +78,7 @@ def main():
         print(f'Checksums written: {len(entries)} code files, {len(data)} dataset files.')
         return
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    target = args.out_dir / 'DT-SPM_GitHub_R1_2026-09-30.zip'
+    target = args.out_dir / 'DT-SPM_GitHub_R2.zip'
     files += [ROOT / 'MANIFEST_code.sha256', ROOT / 'MANIFEST.sha256']
     with zipfile.ZipFile(target, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for path in sorted(files):

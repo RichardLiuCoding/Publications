@@ -7,6 +7,8 @@ This folder contains the notebooks, analysis scripts and environment records for
 
 The code and dataset use the package identifier `R1-repro-2026-09-30`. A final Git release tag, commit and archive DOIs remain to be recorded. Licence and creator metadata require author confirmation; see [RIGHTS_AND_RELEASE_STATUS.txt](RIGHTS_AND_RELEASE_STATUS.txt).
 
+The folder `revision_2026-12/` adds the R2 error metrics and instability counts (Supplementary Note 6, Tables S8 and S9, and the added columns of Tables S4, S5 and S6). Its [README_R2.md](revision_2026-12/README_R2.md) maps each new number to its script and output row.
+
 ## Download and run
 
 Clone the repository and enter this folder:
@@ -79,6 +81,7 @@ SHA256: 0c8f3788aee370c07b29fa8d337efd8eb6d76c7a7b622f4088e48bec794748e5
 | `calibration_cache/` | Archived per-condition controller fits and submitted prediction records |
 | `codes/` | Scanner, calibration, descriptor and plotting functions used by the notebooks and revision scripts |
 | `revision_2026-09/codes/` | Revised benchmark, audit, CV, bundle and figure producers |
+| `revision_2026-12/` | R2 metrics: scripts and output tables |
 | `reference/revised/` | Original saved revised-analysis outputs and figures, kept as comparison targets |
 | `reference/current_submission_figures/` | Exact images embedded in the current manuscript and supplementary document |
 | `splits/` | Condition-level split assignments and FD-curve cross-validation assignments |
@@ -108,4 +111,4 @@ The submitted CNN–LSTM corrections use measured target-condition signals. They
 
 The main reproduction route starts from measured archives and supplied calibration records. It rebuilds the FD libraries and intermediate plot bundles, then refits the revised predictive models. The expensive historical calibration fits are included as explicit inputs. Their source notebooks and functions are supplied; three grating controller fits are checked during bundle regeneration. The package does not claim a fresh refit of all historical FD and controller parameters. FD calibration and exploratory notebooks are provenance sources; the documented driver defines the tested execution route.
 
-The validation environment is recorded independently from the September revised-analysis record. Package installation dates do not establish the environment used for the original submission. Exact file hashes identify the supplied inputs and reference outputs; numerical comparisons use stated tolerances because trained models and linear algebra can vary across platforms. `VERIFICATION_REPORT.md` lists the small differences in the historical neural audit and grating bundle reconstruction; these are retained explicitly in the reports.
+The validation environment is recorded independently from the September revised-analysis record. Package installation dates do not establish the environment used for the original submission. Exact file hashes identify the supplied inputs and reference outputs; numerical comparisons use stated tolerances because trained models and linear algebra can vary across platforms. `VERIFICATION_REPORT.md` lists the small differences in the historical neural audit and grating bundle reconstruction; these are retained explicitly in the reports. On macOS 27.2.1, the AlScN Qalign results of the models that use the scanner simulation differ from the archive; see the note of 12 December 2026 in `VERIFICATION_REPORT.md`.

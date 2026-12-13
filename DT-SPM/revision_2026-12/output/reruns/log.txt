@@ -1,0 +1,57 @@
+   fold 0: n_test=181, local PI fits used=63
+   fold 1: n_test=179, local PI fits used=64
+   fold 2: n_test=179, local PI fits used=66
+   fold 3: n_test=181, local PI fits used=61
+   fold 4: n_test=180, local PI fits used=66
+runA block5 106 s
+   fold 0: n_test=175, local PI fits used=63
+   fold 1: n_test=184, local PI fits used=61
+   fold 2: n_test=179, local PI fits used=65
+   fold 3: n_test=182, local PI fits used=65
+   fold 4: n_test=180, local PI fits used=66
+runA speed 180 s
+   fold 0: n_test=229, local PI fits used=64
+   fold 1: n_test=233, local PI fits used=57
+   fold 2: n_test=216, local PI fits used=55
+   fold 3: n_test=222, local PI fits used=64
+runA setpoint 236 s
+   fold 0: n_test=225, local PI fits used=64
+runA submitted 250 s
+   fold 0: n_test=181, local PI fits used=63
+   fold 1: n_test=179, local PI fits used=64
+   fold 2: n_test=179, local PI fits used=66
+   fold 3: n_test=181, local PI fits used=61
+   fold 4: n_test=180, local PI fits used=66
+runB block5 95 s
+   fold 0: n_test=175, local PI fits used=63
+   fold 1: n_test=184, local PI fits used=61
+   fold 2: n_test=179, local PI fits used=65
+   fold 3: n_test=182, local PI fits used=65
+   fold 4: n_test=180, local PI fits used=66
+runB speed 165 s
+   fold 0: n_test=229, local PI fits used=64
+   fold 1: n_test=233, local PI fits used=57
+   fold 2: n_test=216, local PI fits used=55
+   fold 3: n_test=222, local PI fits used=64
+runB setpoint 220 s
+   fold 0: n_test=225, local PI fits used=64
+runB submitted 234 s
+   fold 0: n_test=181, local PI fits used=63
+   fold 1: n_test=179, local PI fits used=64
+   fold 2: n_test=179, local PI fits used=66
+   fold 3: n_test=181, local PI fits used=61
+   fold 4: n_test=180, local PI fits used=66
+runC block5 97 s
+   fold 0: n_test=175, local PI fits used=63
+   fold 1: n_test=184, local PI fits used=61
+   fold 2: n_test=179, local PI fits used=65
+   fold 3: n_test=182, local PI fits used=65
+   fold 4: n_test=180, local PI fits used=66
+runC speed 167 s
+   fold 0: n_test=229, local PI fits used=64
+   fold 1: n_test=233, local PI fits used=57
+   fold 2: n_test=216, local PI fits used=55
+   fold 3: n_test=222, local PI fits used=64
+runC setpoint 222 s
+   fold 0: n_test=225, local PI fits used=64
+runC submitted 236 s

@@ -15,6 +15,7 @@ Run commands from the package root. `run_reproduction.py` sets the output direct
 | Supplementary Figures 3, 6, 8 | `rv_legacy_figures.py`, executing `_make_pub_figures.py`; archived submitted arrays | `figures/legacy_supplement/r1_step2_pinn.png`, `r3_correction.png`, `r4_decoupling.png` |
 | Supplementary Figures 9–10 | `rv_figures.py si`; learning curves, benchmark predictions and audit results | `figures/FigS9_learning_curves.*`, `FigS10_audit_regimes.*` |
 | Tables S2–S7 | `rv_si_tables.py`; revised output files and recorded acquisition metadata | `manuscript/si_tables.json`; contains table text and layout records |
+| Tables S8–S9; added columns of Tables S4–S6; Supplementary Note 6 | `revision_2026-12/codes/rv_r2_metrics.py`, `rv_r2_diagnostics.py` (Table S6); archived R1 held-out predictions, no refitting | `revision_2026-12/output/r2_*.csv` |
 | Table S1 / inference contract | Method specification in the manuscript and `rv_tap300.py`; not a computed result | Supporting condition and calibration manifests |
 | FD libraries | `rv_build_fd.py`; raw IBW files and recorded conversion factors | `output/fd_libraries/*.npz`, `fd_regeneration_report.json` |
 | Plot bundles | `rv_build_bundles.py --verify-local 3`; measured archives, FD libraries and cached local fits | `output/bundles/*.npz`, `bundle_regeneration_report.json` |

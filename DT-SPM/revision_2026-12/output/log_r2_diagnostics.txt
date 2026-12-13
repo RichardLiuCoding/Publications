@@ -1,0 +1,71 @@
+scan_speed {0.25: 41} | all: {0.25: 175, 0.5: 184, 1.0: 179, 2.0: 182, 4.0: 180}
+setpoint {0.1: 3, 0.2: 3, 0.3: 4, 0.4: 7, 0.5: 6, 0.6: 7, 0.7: 4, 0.8: 7} | all: {0.1: 113, 0.2: 109, 0.3: 105, 0.4: 111, 0.5: 116, 0.6: 117, 0.7: 111, 0.8: 118}
+igain {10.0: 41} | all: {10.0: 300, 30.0: 321, 50.0: 279}
+drive_nm {3.121: 3, 3.745: 5, 4.37: 5, 4.994: 2, 5.618: 1, 6.242: 6, 6.867: 7, 7.491: 3, 8.115: 3, 8.739: 1, 9.363: 5} | all: {3.121: 83, 3.745: 83, 4.37: 83, 4.994: 85, 5.618: 76, 6.242: 81, 6.867: 87, 7.491: 77, 8.115: 79, 8.739: 83, 9.363: 83}
+measured Q_align around the threshold: [  10.3   10.4   10.5   10.6   10.7   11.2   16.1   20.9   69.6  109.9
+  110.7  140.   298.2  357.3  509.3  546.3  554.3  583.9  718.8  779.8
+  850.6 1037.7 1110.2 1116.7 1207.4 1267.8 1277.2 1374.4 1614.6 1752.2
+ 1857.1 2041.9 2070.8 2103.  2161.1 2390.8 2451.3 2466.4 2521.8 2581.3
+ 2647.7 2667.5 2774.8 2817.7 2997.5 3024.7 3051.4 3149.9 3212.9]
+                   false                               missed                               n_unstable                              
+threshold_nm       10.0  20.0  30.0  50.0  100.0 200.0  10.0  20.0  30.0  50.0  100.0 200.0      10.0  20.0  30.0  50.0  100.0 200.0
+scheme    model                                                                                                                     
+block5    gbm_ctrl  16.0  16.0  12.0   8.0   8.0   8.0   14.0   8.0   9.0  13.0  20.0  23.0       49.0  42.0  41.0  41.0  40.0  37.0
+          hyb_gbm   16.0  16.0  14.0  10.0  10.0   8.0    9.0  12.0  11.0  13.0  17.0  20.0       49.0  42.0  41.0  41.0  40.0  37.0
+          knn_ctrl  22.0  16.0  13.0   9.0   9.0   6.0   17.0  13.0  13.0  15.0  19.0  19.0       49.0  42.0  41.0  41.0  40.0  37.0
+setpoint  gbm_ctrl  16.0  15.0  15.0  15.0  14.0  11.0    8.0   5.0   4.0   4.0  10.0  20.0       49.0  42.0  41.0  41.0  40.0  37.0
+          hyb_gbm   19.0  16.0  14.0  10.0  10.0  10.0   30.0  25.0  24.0  25.0  28.0  30.0       49.0  42.0  41.0  41.0  40.0  37.0
+          knn_ctrl  30.0  16.0  12.0  12.0   7.0   4.0    7.0   1.0   3.0   5.0  13.0  14.0       49.0  42.0  41.0  41.0  40.0  37.0
+speed     gbm_ctrl  54.0  48.0  46.0  41.0  33.0  27.0   49.0  42.0  41.0  41.0  40.0  37.0       49.0  42.0  41.0  41.0  40.0  37.0
+          hyb_gbm   60.0  55.0  54.0  51.0  43.0  33.0   49.0  42.0  41.0  41.0  40.0  37.0       49.0  42.0  41.0  41.0  40.0  37.0
+          knn_ctrl  42.0  32.0  19.0  10.0   9.0   9.0   49.0  42.0  41.0  41.0  40.0  37.0       49.0  42.0  41.0  41.0  40.0  37.0
+submitted gbm_ctrl   2.0   2.0   2.0   2.0   2.0   1.0    5.0   3.0   2.0   2.0   3.0   4.0       15.0  12.0  11.0  11.0  11.0  11.0
+          hyb_gbm    3.0   3.0   3.0   2.0   1.0   1.0    3.0   1.0   1.0   1.0   4.0   4.0       15.0  12.0  11.0  11.0  11.0  11.0
+          knn_ctrl   2.0   3.0   2.0   2.0   2.0   1.0    3.0   2.0   1.0   1.0   2.0   2.0       15.0  12.0  11.0  11.0  11.0  11.0
+block5 median largest errors [3209. 3146. 3048.] share of summed error from truly unstable 0.983
+block5 physics largest errors [3210. 3147. 3049.] share of summed error from truly unstable 0.88
+block5 physics_cal largest errors [3209. 3146. 3047.] share of summed error from truly unstable 0.981
+block5 knn_ctrl largest errors [3122. 2962. 2749.] share of summed error from truly unstable 0.885
+block5 ridge_ctrl largest errors [3210. 3145. 3048.] share of summed error from truly unstable 0.988
+block5 gbm_ctrl largest errors [2958. 2883. 2710.] share of summed error from truly unstable 0.931
+block5 ridge_ctrl_fd largest errors [3210. 3146. 3048.] share of summed error from truly unstable 0.988
+block5 gbm_ctrl_fd largest errors [2992. 2876. 2643.] share of summed error from truly unstable 0.902
+block5 hyb_ridge largest errors [3206. 3145. 3045.] share of summed error from truly unstable 0.896
+block5 hyb_gbm largest errors [2879. 2587. 2586.] share of summed error from truly unstable 0.856
+block5 hyb_mlp largest errors [47645. 38900. 35020.] share of summed error from truly unstable 0.801
+speed median largest errors [3209. 3147. 3048.] share of summed error from truly unstable 0.982
+speed physics largest errors [3210. 3147. 3049.] share of summed error from truly unstable 0.917
+speed physics_cal largest errors [3210. 3147. 3048.] share of summed error from truly unstable 0.978
+speed knn_ctrl largest errors [3209. 3146. 3047.] share of summed error from truly unstable 0.947
+speed ridge_ctrl largest errors [3210. 3147. 3049.] share of summed error from truly unstable 0.981
+speed gbm_ctrl largest errors [3580. 3209. 3146.] share of summed error from truly unstable 0.593
+speed ridge_ctrl_fd largest errors [3211. 3147. 3049.] share of summed error from truly unstable 0.981
+speed gbm_ctrl_fd largest errors [3554. 3209. 3146.] share of summed error from truly unstable 0.605
+speed hyb_ridge largest errors [3211. 3149. 3049.] share of summed error from truly unstable 0.953
+speed hyb_gbm largest errors [4726. 3829. 3460.] share of summed error from truly unstable 0.545
+speed hyb_mlp largest errors [3208. 3147. 3047.] share of summed error from truly unstable 0.98
+setpoint median largest errors [3210. 3147. 3048.] share of summed error from truly unstable 0.98
+setpoint physics largest errors [4854. 4529. 3211.] share of summed error from truly unstable 0.746
+setpoint physics_cal largest errors [3209. 3146. 3048.] share of summed error from truly unstable 0.977
+setpoint knn_ctrl largest errors [3153. 2997. 2940.] share of summed error from truly unstable 0.887
+setpoint ridge_ctrl largest errors [3207. 3137. 3044.] share of summed error from truly unstable 0.957
+setpoint gbm_ctrl largest errors [3099. 2728. 2703.] share of summed error from truly unstable 0.885
+setpoint ridge_ctrl_fd largest errors [3210. 3143. 3047.] share of summed error from truly unstable 0.963
+setpoint gbm_ctrl_fd largest errors [3155. 2981. 2934.] share of summed error from truly unstable 0.944
+setpoint hyb_ridge largest errors [10713. 10377.  9150.] share of summed error from truly unstable 0.594
+setpoint hyb_gbm largest errors [3208. 3141. 3047.] share of summed error from truly unstable 0.934
+setpoint hyb_mlp largest errors [3820153. 2205791.  573642.] share of summed error from truly unstable 0.932
+submitted median largest errors [3146. 3048. 2814.] share of summed error from truly unstable 0.983
+submitted physics largest errors [3147. 3049. 2815.] share of summed error from truly unstable 0.857
+submitted physics_cal largest errors [3146. 3047. 2813.] share of summed error from truly unstable 0.983
+submitted knn_ctrl largest errors [2898. 1663. 1028.] share of summed error from truly unstable 0.809
+submitted ridge_ctrl largest errors [3146. 3048. 2813.] share of summed error from truly unstable 0.987
+submitted gbm_ctrl largest errors [2723. 2702. 1589.] share of summed error from truly unstable 0.952
+submitted ridge_ctrl_fd largest errors [3147. 3048. 2813.] share of summed error from truly unstable 0.989
+submitted gbm_ctrl_fd largest errors [3172. 2535. 2255.] share of summed error from truly unstable 0.929
+submitted hyb_ridge largest errors [3147. 3047. 2813.] share of summed error from truly unstable 0.883
+submitted hyb_gbm largest errors [2148. 1520. 1097.] share of summed error from truly unstable 0.94
+submitted hyb_mlp largest errors [5322. 5046. 2074.] share of summed error from truly unstable 0.96
+conditions at the slowest speed and lowest gain: 60 | unstable among them: 41 | unstable elsewhere: 0
+unstable conditions in training, per fold: {'block5': [31, 27, 38, 37, 31], 'speed': [0, 41, 41, 41, 41], 'setpoint': [30, 28, 30, 35], 'submitted': [30]}
+unstable conditions in test, per fold: {'block5': [10, 14, 3, 4, 10], 'speed': [41, 0, 0, 0, 0], 'setpoint': [11, 13, 11, 6], 'submitted': [11]}

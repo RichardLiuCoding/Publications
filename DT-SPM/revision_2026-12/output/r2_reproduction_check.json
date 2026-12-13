@@ -1,0 +1,9 @@
+{
+ "threshold_nm": 50.0,
+ "rule": "unstable if Q_align > threshold (measured and predicted)",
+ "r1_values_recomputed_and_matched": {
+  "tap300": 500,
+  "grating": 36
+ },
+ "relative_tolerance": 1e-09
+}

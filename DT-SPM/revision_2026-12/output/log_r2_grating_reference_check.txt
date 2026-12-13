@@ -1,0 +1,181 @@
+condition 9: (64, 53) | primary: 0 (63, 7) Q_align 6.52 nm | distinct training pairs: 21
+ period_px  phase_px  size  min
+        63         7     1    0
+        64         0     2   47
+        64         2     1   22
+        64         5     2   25
+        64         6     3   18
+        64         7     1   17
+        64         8     2   42
+        64        10     1   43
+        64        11     2   15
+        64        13     3   21
+        64        15     1   19
+        64        16     1   45
+        64        18     1   24
+        64        23     1   58
+        64        43     2   54
+        64        44     3    4
+        64        45     3    8
+        64        46     8    1
+        64        47     2    3
+        64        48     4   13
+        64        49     4   14
+18 s
+                                    setting  condition  period_px  phase_px   model  scope  Q_MAE  Q_MedAE  Q_P90AE  line_median  line_mean  line_P90
+                                    archive          9         64        53 physics   fold 13.365    3.678   24.979       48.329     48.680    53.469
+                                    archive          9         64        53 physics pooled 10.103    6.097   17.107       49.056     50.574    54.363
+                                    archive          9         64        53  hybrid   fold 13.284    3.952   13.710       21.945     26.454    34.668
+                                    archive          9         64        53  hybrid pooled 13.882    4.029   27.078       22.791     29.264    45.177
+condition 9 (rerun of the archived setting)          9         64        53 physics   fold 13.365    3.678   24.979       48.329     48.680    53.469
+condition 9 (rerun of the archived setting)          9         64        53 physics pooled 10.103    6.097   17.107       49.056     50.574    54.363
+condition 9 (rerun of the archived setting)          9         64        53  hybrid   fold 13.284    3.952   13.710       21.945     26.454    34.668
+condition 9 (rerun of the archived setting)          9         64        53  hybrid pooled 13.882    4.029   27.078       22.791     29.264    45.177
+       primary: cleanest training condition          0         63         7 physics   fold  5.486    3.770    9.631       78.662     71.863    85.184
+       primary: cleanest training condition          0         63         7 physics pooled  8.528    5.436   16.263       50.201     55.211    78.514
+       primary: cleanest training condition          0         63         7  hybrid   fold  5.705    3.910    5.430       22.125     27.309    45.944
+       primary: cleanest training condition          0         63         7  hybrid pooled 12.366    3.993   25.942       22.832     29.435    47.772
+other pairs, pooled, min and max:
+         Q_MAE        Q_MedAE       Q_P90AE        line_median       line_mean        line_P90        
+           min    max     min   max     min    max         min   max       min    max      min     max
+model                                                                                                 
+hybrid   12.14  12.38    3.71  4.18   16.20  26.03       22.78  23.1     28.64  29.46    45.15   47.80
+physics   8.51   8.63    5.44  6.17   16.26  16.26       49.30  50.2     50.22  58.62    54.57  100.08
+{
+ "max_abs_line_difference_rerun_vs_archive_nm": {
+  "physics": 2.4158453015843406e-13,
+  "hybrid": 6.821210263296962e-13
+ },
+ "archive": {
+  "line_RMSE_median": {
+   "physics": 49.05585655610637,
+   "data": 22.061047416775686,
+   "hybrid": 22.790567556194603
+  },
+  "line_RMSE_mean": {
+   "physics": 50.57392912353634,
+   "data": 28.5658697271338,
+   "hybrid": 29.26433032327445
+  },
+  "Q_MAE": {
+   "physics": 10.10349716137183,
+   "data": 10.135538284064223,
+   "hybrid": 13.88203819264197
+  },
+  "paired_95CI": {
+   "Q_MAE phys-hyb": [
+    -11.929017053074482,
+    2.0495509039350215
+   ],
+   "Q_MAE data-hyb": [
+    -8.76440114414629,
+    0.030216040759878587
+   ],
+   "Q_MAE phys-data": [
+    -5.3628606198976145,
+    5.018543658384982
+   ],
+   "lineRMSE_med phys-hyb": [
+    23.9096224055545,
+    28.374799948906688
+   ],
+   "lineRMSE_med data-hyb": [
+    -1.8189200195163622,
+    0.17923484801405465
+   ]
+  },
+  "missed": {
+   "physics": 2,
+   "data": 2,
+   "hybrid": 2
+  },
+  "false": {
+   "physics": 1,
+   "data": 2,
+   "hybrid": 4
+  }
+ },
+ "primary": {
+  "line_RMSE_median": {
+   "physics": 50.20051191287469,
+   "data": 22.061047416775686,
+   "hybrid": 22.832348518882675
+  },
+  "line_RMSE_mean": {
+   "physics": 55.210651888287764,
+   "data": 28.5658697271338,
+   "hybrid": 29.43533698708006
+  },
+  "Q_MAE": {
+   "physics": 8.52776445465334,
+   "data": 10.135538284064223,
+   "hybrid": 12.366280287055988
+  },
+  "paired_95CI": {
+   "Q_MAE phys-hyb": [
+    -11.989771298783854,
+    2.1209786500445595
+   ],
+   "Q_MAE data-hyb": [
+    -5.80689138430831,
+    0.39741983819261917
+   ],
+   "Q_MAE phys-data": [
+    -6.375808174609699,
+    2.1388111494960094
+   ],
+   "lineRMSE_med phys-hyb": [
+    24.713214465537156,
+    30.108064269284256
+   ],
+   "lineRMSE_med data-hyb": [
+    -1.8661894445017757,
+    0.11317157580622705
+   ]
+  },
+  "missed": {
+   "physics": 2,
+   "data": 2,
+   "hybrid": 2
+  },
+  "false": {
+   "physics": 0,
+   "data": 2,
+   "hybrid": 3
+  }
+ },
+ "largest_changes_in_fold": [
+  {
+   "condition": 6,
+   "measured": 16.25996595877649,
+   "physics_archive": 111.21031991238588,
+   "physics_primary": 15.521124055261408,
+   "hybrid_archive": 126.66967482198862,
+   "hybrid_primary": 46.770781085233985
+  },
+  {
+   "condition": 9,
+   "measured": 10.362687473211206,
+   "physics_archive": 37.01329776090239,
+   "physics_primary": 34.494078669118295,
+   "hybrid_archive": 25.0963608064836,
+   "hybrid_primary": 15.920005118625495
+  },
+  {
+   "condition": 56,
+   "measured": 9.024278876196854,
+   "physics_archive": 11.527396552893183,
+   "physics_primary": 10.764122847489679,
+   "hybrid_archive": 9.218555742449936,
+   "hybrid_primary": 11.152074052096973
+  },
+  {
+   "condition": 39,
+   "measured": 10.006393566696241,
+   "physics_archive": 8.374698348324246,
+   "physics_primary": 7.69153596517341,
+   "hybrid_archive": 6.7105863046374905,
+   "hybrid_primary": 7.9178224950617455
+  }
+ ]
+}

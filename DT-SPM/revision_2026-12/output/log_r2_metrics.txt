@@ -1,0 +1,155 @@
+R1 values recomputed and matched: 500 (AlScN) + 36 (grating)
+   scheme   target         model   n  MedAE       MAE   P90AE     rho
+   block5  Q_align        median 900 0.8718   74.8960  3.7675 -0.0762
+   block5  Q_align       physics 900 1.5528   83.6357 34.2823 -0.1676
+   block5  Q_align   physics_cal 900 1.2765   75.0000  3.6024  0.2081
+   block5  Q_align      knn_ctrl 900 0.2951   60.2259  1.7793  0.8779
+   block5  Q_align      gbm_ctrl 900 0.2412   68.3532  1.3112  0.9135
+   block5  Q_align   gbm_ctrl_fd 900 0.4050   68.1266  1.6701  0.8503
+   block5  Q_align    ridge_ctrl 900 0.6414   74.4331  2.9221  0.7662
+   block5  Q_align ridge_ctrl_fd 900 0.7009   74.4018  2.6352  0.7711
+   block5  Q_align     hyb_ridge 900 1.0575   81.9503  6.3586  0.4675
+   block5  Q_align       hyb_gbm 900 0.4487   65.5562  2.0638  0.8252
+   block5  Q_align       hyb_mlp 900 0.3476  252.0935  1.9399  0.8697
+   block5 Q_safety        median 900 0.1518    0.1847  0.3956 -0.0163
+   block5 Q_safety       physics 900 0.1255    0.1411  0.3027  0.9136
+   block5 Q_safety   physics_cal 900 0.0814    0.0868  0.1636  0.9108
+   block5 Q_safety      knn_ctrl 900 0.0212    0.0312  0.0694  0.9871
+   block5 Q_safety      gbm_ctrl 900 0.0075    0.0151  0.0320  0.9919
+   block5 Q_safety   gbm_ctrl_fd 900 0.0079    0.0156  0.0330  0.9922
+   block5 Q_safety    ridge_ctrl 900 0.0272    0.0412  0.0936  0.9782
+   block5 Q_safety ridge_ctrl_fd 900 0.0198    0.0293  0.0589  0.9824
+   block5 Q_safety     hyb_ridge 900 0.0225    0.0309  0.0599  0.9802
+   block5 Q_safety       hyb_gbm 900 0.0112    0.0200  0.0443  0.9881
+   block5 Q_safety       hyb_mlp 900 0.0127    0.0207  0.0398  0.9892
+    speed  Q_align        median 900 0.9357   74.9312  3.6685 -0.2530
+    speed  Q_align       physics 900 1.5489   80.3342 24.2063 -0.2015
+    speed  Q_align   physics_cal 900 1.3523   75.2923  4.6781  0.1177
+    speed  Q_align      knn_ctrl 900 0.6447   77.6931  3.7548  0.7816
+    speed  Q_align      gbm_ctrl 900 0.7310  124.0204 16.4900  0.6982
+    speed  Q_align   gbm_ctrl_fd 900 0.7775  121.6727 14.6053  0.6602
+    speed  Q_align    ridge_ctrl 900 0.9537   74.9324  4.3970  0.5594
+    speed  Q_align ridge_ctrl_fd 900 0.9751   74.9240  4.6293  0.5877
+    speed  Q_align     hyb_ridge 900 1.6319   77.0924  8.6888  0.2584
+    speed  Q_align       hyb_gbm 900 0.7616  135.0266 65.8113  0.6149
+    speed  Q_align       hyb_mlp 900 0.6730   75.0604  3.6030  0.7060
+    speed Q_safety        median 900 0.1480    0.1869  0.3918 -0.1403
+    speed Q_safety       physics 900 0.1255    0.1411  0.3027  0.9136
+    speed Q_safety   physics_cal 900 0.0826    0.0888  0.1714  0.9028
+    speed Q_safety      knn_ctrl 900 0.0283    0.0400  0.0890  0.9741
+    speed Q_safety      gbm_ctrl 900 0.0278    0.0360  0.0779  0.9811
+    speed Q_safety   gbm_ctrl_fd 900 0.0268    0.0360  0.0786  0.9817
+    speed Q_safety    ridge_ctrl 900 0.0286    0.0438  0.0942  0.9740
+    speed Q_safety ridge_ctrl_fd 900 0.0220    0.0301  0.0567  0.9822
+    speed Q_safety     hyb_ridge 900 0.0235    0.0313  0.0594  0.9813
+    speed Q_safety       hyb_gbm 900 0.0270    0.0373  0.0820  0.9799
+    speed Q_safety       hyb_mlp 900 0.0132    0.0239  0.0593  0.9867
+ setpoint  Q_align        median 900 1.0914   75.0845  4.0073 -0.6274
+ setpoint  Q_align       physics 900 1.6370   98.7706 35.4174 -0.4100
+ setpoint  Q_align   physics_cal 900 1.6481   75.3016  4.2248 -0.2765
+ setpoint  Q_align      knn_ctrl 900 0.6039   61.6978  3.0679  0.7812
+ setpoint  Q_align      gbm_ctrl 900 0.6134   66.7716  2.8908  0.7748
+ setpoint  Q_align   gbm_ctrl_fd 900 0.6287   69.8047  2.7055  0.7661
+ setpoint  Q_align    ridge_ctrl 900 1.3768   76.8308 13.9811  0.6519
+ setpoint  Q_align ridge_ctrl_fd 900 1.1283   76.3448 11.7670  0.7079
+ setpoint  Q_align     hyb_ridge 900 1.5632  123.4739 15.6794  0.3802
+ setpoint  Q_align       hyb_gbm 900 0.7380   74.6872  3.4084  0.7220
+ setpoint  Q_align       hyb_mlp 900 0.7086 9026.4394 48.8393  0.7887
+ setpoint Q_safety        median 900 0.2207    0.2433  0.4637 -0.9372
+ setpoint Q_safety       physics 900 0.1255    0.1411  0.3027  0.9136
+ setpoint Q_safety   physics_cal 900 0.0922    0.1071  0.2117  0.8388
+ setpoint Q_safety      knn_ctrl 900 0.0995    0.1354  0.2960  0.7541
+ setpoint Q_safety      gbm_ctrl 900 0.0975    0.1412  0.2969  0.7240
+ setpoint Q_safety   gbm_ctrl_fd 900 0.0978    0.1409  0.2950  0.7251
+ setpoint Q_safety    ridge_ctrl 900 0.0787    0.1208  0.2973  0.7224
+ setpoint Q_safety ridge_ctrl_fd 900 0.0561    0.0912  0.2343  0.8698
+ setpoint Q_safety     hyb_ridge 900 0.0567    0.0765  0.1756  0.9210
+ setpoint Q_safety       hyb_gbm 900 0.0500    0.0682  0.1519  0.9385
+ setpoint Q_safety       hyb_mlp 900 0.0321    0.0667  0.1834  0.9477
+submitted  Q_align        median 225 0.8243   80.1960  4.2107     NaN
+submitted  Q_align       physics 225 1.6520   92.0812 49.1015 -0.2514
+submitted  Q_align   physics_cal 225 1.1165   80.1933  3.6623  0.2514
+submitted  Q_align      knn_ctrl 225 0.3507   45.8909  2.1576  0.9107
+submitted  Q_align      gbm_ctrl 225 0.1964   63.0353  1.0152  0.9386
+submitted  Q_align   gbm_ctrl_fd 225 0.3291   67.9550  1.6552  0.8980
+submitted  Q_align    ridge_ctrl 225 0.5833   79.8098  3.7032  0.7774
+submitted  Q_align ridge_ctrl_fd 225 0.6040   79.6581  2.6690  0.7987
+submitted  Q_align     hyb_ridge 225 1.2447   89.0607 15.2396  0.4452
+submitted  Q_align       hyb_gbm 225 0.4124   39.6594  2.3305  0.8584
+submitted  Q_align       hyb_mlp 225 0.2815   88.9838  2.8693  0.9226
+submitted Q_safety        median 225 0.1478    0.1864  0.4072     NaN
+submitted Q_safety       physics 225 0.1295    0.1446  0.2982  0.9154
+submitted Q_safety   physics_cal 225 0.0836    0.0889  0.1614  0.9154
+submitted Q_safety      knn_ctrl 225 0.0315    0.0458  0.1095  0.9786
+submitted Q_safety      gbm_ctrl 225 0.0054    0.0124  0.0263  0.9954
+submitted Q_safety   gbm_ctrl_fd 225 0.0069    0.0127  0.0250  0.9955
+submitted Q_safety    ridge_ctrl 225 0.0263    0.0431  0.0999  0.9814
+submitted Q_safety ridge_ctrl_fd 225 0.0166    0.0254  0.0544  0.9856
+submitted Q_safety     hyb_ridge 225 0.0171    0.0268  0.0514  0.9845
+submitted Q_safety       hyb_gbm 225 0.0083    0.0163  0.0345  0.9918
+submitted Q_safety       hyb_mlp 225 0.0091    0.0156  0.0289  0.9938
+   scheme         model  threshold_nm   n  n_unstable  n_stable  detected  missed  false  predicted_unstable
+   block5        median          50.0 900          41       859         0      41      0                   0
+   block5       physics          50.0 900          41       859         0      41     39                  39
+   block5   physics_cal          50.0 900          41       859         0      41      0                   0
+   block5      knn_ctrl          50.0 900          41       859        26      15      9                  35
+   block5      gbm_ctrl          50.0 900          41       859        28      13      8                  36
+   block5   gbm_ctrl_fd          50.0 900          41       859        23      18     11                  34
+   block5    ridge_ctrl          50.0 900          41       859         0      41      0                   0
+   block5 ridge_ctrl_fd          50.0 900          41       859         0      41      0                   0
+   block5     hyb_ridge          50.0 900          41       859         0      41      5                   5
+   block5       hyb_gbm          50.0 900          41       859        28      13     10                  38
+   block5       hyb_mlp          50.0 900          41       859        23      18     10                  33
+    speed        median          50.0 900          41       859         0      41      0                   0
+    speed       physics          50.0 900          41       859         0      41     29                  29
+    speed   physics_cal          50.0 900          41       859         0      41      0                   0
+    speed      knn_ctrl          50.0 900          41       859         0      41     10                  10
+    speed      gbm_ctrl          50.0 900          41       859         0      41     41                  41
+    speed   gbm_ctrl_fd          50.0 900          41       859         0      41     41                  41
+    speed    ridge_ctrl          50.0 900          41       859         0      41      0                   0
+    speed ridge_ctrl_fd          50.0 900          41       859         0      41      0                   0
+    speed     hyb_ridge          50.0 900          41       859         0      41      3                   3
+    speed       hyb_gbm          50.0 900          41       859         0      41     51                  51
+    speed       hyb_mlp          50.0 900          41       859         0      41      2                   2
+ setpoint        median          50.0 900          41       859         0      41      0                   0
+ setpoint       physics          50.0 900          41       859         0      41     36                  36
+ setpoint   physics_cal          50.0 900          41       859         0      41      0                   0
+ setpoint      knn_ctrl          50.0 900          41       859        36       5     12                  48
+ setpoint      gbm_ctrl          50.0 900          41       859        37       4     15                  52
+ setpoint   gbm_ctrl_fd          50.0 900          41       859        28      13     14                  42
+ setpoint    ridge_ctrl          50.0 900          41       859         0      41      4                   4
+ setpoint ridge_ctrl_fd          50.0 900          41       859         0      41      5                   5
+ setpoint     hyb_ridge          50.0 900          41       859         0      41     25                  25
+ setpoint       hyb_gbm          50.0 900          41       859        16      25     10                  26
+ setpoint       hyb_mlp          50.0 900          41       859        32       9     51                  83
+submitted        median          50.0 225          11       214         0      11      0                   0
+submitted       physics          50.0 225          11       214         0      11     12                  12
+submitted   physics_cal          50.0 225          11       214         0      11      0                   0
+submitted      knn_ctrl          50.0 225          11       214        10       1      2                  12
+submitted      gbm_ctrl          50.0 225          11       214         9       2      2                  11
+submitted   gbm_ctrl_fd          50.0 225          11       214        11       0      2                  13
+submitted    ridge_ctrl          50.0 225          11       214         0      11      0                   0
+submitted ridge_ctrl_fd          50.0 225          11       214         0      11      0                   0
+submitted     hyb_ridge          50.0 225          11       214         0      11      5                   5
+submitted       hyb_gbm          50.0 225          11       214        10       1      2                  12
+submitted       hyb_mlp          50.0 225          11       214         9       2      4                  13
+    split   model  n  Q_MAE  Q_MedAE  line_RMSE_median  line_RMSE_mean  Q_P90AE  line_RMSE_P90
+submitted physics 20  7.337    3.244            49.278          49.913   14.777         52.800
+submitted    data 20  8.334    3.823            21.324          23.816   16.385         35.778
+submitted  hybrid 20  8.889    4.430            21.969          23.853   18.511         38.978
+      cv5 physics 60 10.103    6.097            49.056          50.574   17.107         54.363
+      cv5    data 60 10.136    3.967            22.061          28.566   18.528         48.112
+      cv5  hybrid 60 13.882    4.029            22.791          29.264   27.078         45.177
+   chrono physics 20  5.885    0.528            49.081          51.388   15.703         57.144
+   chrono    data 20 14.151    4.103            24.000          29.097   51.564         46.342
+   chrono  hybrid 20 14.853    5.203            24.149          29.084   55.084         47.311
+    split   model  threshold_nm  n  n_unstable  n_stable  detected  missed  false  predicted_unstable
+submitted physics          50.0 20           1        19         0       1      0                   0
+submitted    data          50.0 20           1        19         0       1      0                   0
+submitted  hybrid          50.0 20           1        19         0       1      0                   0
+      cv5 physics          50.0 60           2        58         0       2      1                   1
+      cv5    data          50.0 60           2        58         0       2      2                   2
+      cv5  hybrid          50.0 60           2        58         0       2      4                   4
+   chrono physics          50.0 20           1        19         0       1      0                   0
+   chrono    data          50.0 20           1        19         0       1      2                   2
+   chrono  hybrid          50.0 20           1        19         0       1      2                   2

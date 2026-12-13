@@ -14,6 +14,10 @@ The intermediate AlScN bundle reproduces all 38 compared arrays exactly. For the
 
 The bundle stage also refits grating conditions 0, 2 and 4. Conditions 0 and 4 reproduce the archived log-gains; condition 2 has a log10(P) difference of about `1.40e-4`, with the same log10(I) boundary value. These are selected local checks, not a refit of all historical calibration objects.
 
+### Note added 12 December 2026 (R2)
+
+The agreement stated above holds for the verification run of 30 September 2026, which was made under macOS 26.6.2, the system of the archived R1 run. Those two runs give identical AlScN predictions. Under macOS 27.2.1, with the same code, inputs and package versions, repeated runs agree with each other but do not meet the default tolerance for the AlScN Qalign models that use the scanner simulation (the scanner, its two-parameter calibration, and the ridge, gradient-boosted and MLP residual models). The controls-only and controls + FD models and all load-proxy models match the archive. The manuscript reports the archived predictions. See `revision_2026-12/README_R2.md` and `revision_2026-12/output/r2_rerun_control_metrics.csv`.
+
 ## Scope of execution
 
 `verification/stage_status.json` records exit status and timing for FD preprocessing, bundle generation, the submitted-correction audit, revised AlScN benchmark, mechanism analysis, learning curves, grating benchmark, both encoder CV analyses, the invariance check, split manifests, revised figures, supplementary tables and historical supplementary panels. Individual logs are retained under `verification/logs/`.

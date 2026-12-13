@@ -1,0 +1,11 @@
+{
+ "run": "runA",
+ "macos": "27.2.1",
+ "finished": "2026-12-12 18:58:22",
+ "env": {
+  "OMP_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1"
+ },
+ "separate_numba_cache": false
+}

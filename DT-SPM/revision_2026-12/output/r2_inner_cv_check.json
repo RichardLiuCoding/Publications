@@ -1,0 +1,244 @@
+{
+ "block5": {
+  "n_outer_folds": 5,
+  "n_scanner_calibrations": 5,
+  "folds": [
+   {
+    "outer_fold": 0,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 32,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 63,
+    "of_which_scored_training_conditions": 41,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 1,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 32,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 64,
+    "of_which_scored_training_conditions": 42,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 2,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 32,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 66,
+    "of_which_scored_training_conditions": 40,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 3,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 32,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 61,
+    "of_which_scored_training_conditions": 43,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 4,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 32,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 66,
+    "of_which_scored_training_conditions": 42,
+    "outer_heldout_conditions_in_calibration": 0
+   }
+  ],
+  "max_abs_difference_from_saved_R1_predictions": 1.4075521729154121,
+  "prior_max_abs_difference": 2.4961588351857245e-11
+ },
+ "speed": {
+  "n_outer_folds": 5,
+  "n_scanner_calibrations": 5,
+  "folds": [
+   {
+    "outer_fold": 0,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 63,
+    "of_which_scored_training_conditions": 41,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 1,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 61,
+    "of_which_scored_training_conditions": 41,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 2,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 65,
+    "of_which_scored_training_conditions": 41,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 3,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 65,
+    "of_which_scored_training_conditions": 42,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 4,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 66,
+    "of_which_scored_training_conditions": 43,
+    "outer_heldout_conditions_in_calibration": 0
+   }
+  ],
+  "max_abs_difference_from_saved_R1_predictions": 0.9060600722007901,
+  "prior_max_abs_difference": 3.468780818138839e-12
+ },
+ "setpoint": {
+  "n_outer_folds": 4,
+  "n_scanner_calibrations": 4,
+  "folds": [
+   {
+    "outer_fold": 0,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 64,
+    "of_which_scored_training_conditions": 43,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 1,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 57,
+    "of_which_scored_training_conditions": 36,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 2,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 55,
+    "of_which_scored_training_conditions": 35,
+    "outer_heldout_conditions_in_calibration": 0
+   },
+   {
+    "outer_fold": 3,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 64,
+    "of_which_scored_training_conditions": 42,
+    "outer_heldout_conditions_in_calibration": 0
+   }
+  ],
+  "max_abs_difference_from_saved_R1_predictions": 2.7253035887963457,
+  "prior_max_abs_difference": 4.74275063666596e-11
+ },
+ "submitted": {
+  "n_outer_folds": 1,
+  "n_scanner_calibrations": 1,
+  "folds": [
+   {
+    "outer_fold": 0,
+    "scanner_calibrations": 1,
+    "inner_searches_with_that_calibration": 20,
+    "inner_splits": [
+     4
+    ],
+    "inner_splitter": [
+     "GroupKFold"
+    ],
+    "local_gain_fits_used": 64,
+    "of_which_scored_training_conditions": 36,
+    "outer_heldout_conditions_in_calibration": 0
+   }
+  ],
+  "max_abs_difference_from_saved_R1_predictions": 0.7015730531096651,
+  "prior_max_abs_difference": 0.061437354804551036
+ }
+}

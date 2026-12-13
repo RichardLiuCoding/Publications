@@ -1,0 +1,10 @@
+split,model,threshold_nm,n,n_unstable,n_stable,detected,missed,false,predicted_unstable
+submitted,physics,50.0,20,1,19,0,1,0,0
+submitted,data,50.0,20,1,19,0,1,0,0
+submitted,hybrid,50.0,20,1,19,0,1,0,0
+cv5,physics,50.0,60,2,58,0,2,1,1
+cv5,data,50.0,60,2,58,0,2,2,2
+cv5,hybrid,50.0,60,2,58,0,2,4,4
+chrono,physics,50.0,20,1,19,0,1,0,0
+chrono,data,50.0,20,1,19,0,1,2,2
+chrono,hybrid,50.0,20,1,19,0,1,2,2
