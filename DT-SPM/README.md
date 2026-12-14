@@ -2,23 +2,27 @@
 
 This folder contains the notebooks, analysis scripts and environment records for *Coupled Sample and Instrument Digital Twins for Predictive Amplitude-Modulation Atomic Force Microscopy* (Digital Discovery, DD-ART-07-2026-000467).
 
-- Code: [Publications/DT-SPM on GitHub](https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM)
-- Dataset: [DT-SPM_R1_data_2026-09-30.zip on Google Drive](https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing) (668 MB download; about 942 MB extracted)
+<!-- release-record:start -->
+- Code and data: Zenodo record [10.5281/zenodo.25200872](https://doi.org/10.5281/zenodo.25200872) (this version). Its ZIP, `DT-SPM_R2_code_and_data.zip`, holds this folder with the dataset already in place.
+- Code only: [Publications/DT-SPM on GitHub](https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM), release tag `dt-spm-r2`; the R2 analysis code is public since commit `516657423303f44cb4ad02ebeaf88cd6d8c855c7`.
+- Dataset only: `DT-SPM_R2_data_2026-12-12.zip` (668 MB download; about 942 MB extracted) on [Google Drive](https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing). `download_dataset.py` installs it into a clone of the code.
+- Licences: the source code (`.py` and `.ipynb` files) is under the MIT License (MIT), https://opensource.org/license/mit; all other files, including the dataset and the documentation, are under Creative Commons Attribution 4.0 International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/. See [RIGHTS_AND_RELEASE_STATUS.txt](RIGHTS_AND_RELEASE_STATUS.txt).
 
-The code and dataset use the package identifier `R1-repro-2026-09-30`. A final Git release tag, commit and archive DOIs remain to be recorded. Licence and creator metadata require author confirmation; see [RIGHTS_AND_RELEASE_STATUS.txt](RIGHTS_AND_RELEASE_STATUS.txt).
+The dataset version is `R2-2026-12-12`. It holds the measurements of the R1 dataset; only personal information and embedded image metadata were removed (see `DATA_README.md`).
+<!-- release-record:end -->
 
 The folder `revision_2026-12/` adds the R2 error metrics and instability counts (Supplementary Note 6, Tables S8 and S9, and the added columns of Tables S4, S5 and S6). Its [README_R2.md](revision_2026-12/README_R2.md) maps each new number to its script and output row.
 
 ## Download and run
 
-Clone the repository and enter this folder:
+Get this folder in one of two ways. The Zenodo record holds `DT-SPM_R2_code_and_data.zip`, which contains this folder with the dataset already in place. Extract it, open a terminal in its `DT-SPM` folder, and set up the environment below; `download_dataset.py` then finds every dataset file present and downloads nothing. Or clone the repository, which holds the code only:
 
 ```bash
 git clone https://github.com/RichardLiuCoding/Publications.git
 cd Publications/DT-SPM
 ```
 
-If you already have a local copy, open a terminal in its `DT-SPM` folder. Use CPython 3.10.19 for the recorded environment. On macOS or Linux:
+Use CPython 3.10.19 for the recorded environment. On macOS or Linux:
 
 ```bash
 python3.10 -m venv .venv
@@ -55,22 +59,22 @@ The environment has one recorded package-metadata conflict: `aespm==1.1.4` decla
 
 ## Manual dataset download
 
-If Google Drive blocks an automated request or imposes a download quota, download the ZIP through the dataset link above. Then run:
+If the automated download fails, or if you already have the dataset ZIP, run:
 
 ```bash
-python download_dataset.py --archive "/path/to/DT-SPM_R1_data_2026-09-30.zip"
+python download_dataset.py --archive "/path/to/DT-SPM_R2_data_2026-12-12.zip"
 python verify_package.py
 ```
 
-The local-archive route uses only the Python standard library. Downloading directly from Drive uses `gdown==6.1.0`, which is included in the pinned environment. Both routes check the same archive identity:
+`download_dataset.py` downloads the dataset ZIP from Google Drive. `dataset_config.json` records no Zenodo address, because the Zenodo record holds code and data in one ZIP, so `--source zenodo` has nothing to fetch in this release. The local-archive route uses only the Python standard library. Downloading from Drive uses `gdown==6.1.0`, which is included in the pinned environment. Both routes check the same archive identity:
 
 ```text
-File:   DT-SPM_R1_data_2026-09-30.zip
-Bytes:  668283428
-SHA256: 0c8f3788aee370c07b29fa8d337efd8eb6d76c7a7b622f4088e48bec794748e5
+File:   DT-SPM_R2_data_2026-12-12.zip
+Bytes:  668163102
+SHA256: 8500a8e0b506b0d552da7a29cbd6882bbbca3811321863a5f6e38f9f94715fa6
 ```
 
-[dataset_config.json](dataset_config.json) records the URL and checksums. The dataset includes the measured archives, calibration records, processed libraries, reference results and verification reports. These files are excluded from Git by `.gitignore`. `DATA_README.md` and `MANIFEST_data.sha256` are included with the code so the dataset can be inspected and checked before download. The dataset ZIP retains its original draft deposition metadata; current access links are recorded in `dataset_config.json` and `metadata/hosting.json`.
+[dataset_config.json](dataset_config.json) records the addresses and checksums. The dataset includes the measured archives, calibration records, processed libraries, reference results and verification reports. These files are excluded from Git by `.gitignore`. `DATA_README.md` and `MANIFEST_data.sha256` are included with the code so the dataset can be inspected and checked before download. For this reason the installer reports one file fewer installed than verified. Access links are recorded in `dataset_config.json` and `metadata/hosting.json`.
 
 ## What each folder contains
 

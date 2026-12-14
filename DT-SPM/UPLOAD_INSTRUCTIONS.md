@@ -1,37 +1,33 @@
-# Upload the DT-SPM code to GitHub
+# Update the DT-SPM code
 
-Destination: [RichardLiuCoding/Publications/DT-SPM](https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM).
+Repository: [RichardLiuCoding/Publications/DT-SPM](https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM). The dataset ZIP is not part of the repository. `dataset_config.json` records its addresses, size, and SHA-256.
 
-The prepared folder contains the code and instructions. The dataset ZIP is hosted separately at [Google Drive](https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing). Keep that ZIP unchanged so its checksum continues to match `dataset_config.json`.
+## Before a commit
 
-## Upload from the local repository
-
-The local checkout is `~/Documents/GitHub/Publications`. Review and commit only the `DT-SPM` changes:
+If you edit code or documentation, refresh the code manifests and check them:
 
 ```bash
-cd ~/Documents/GitHub/Publications
-python3 DT-SPM/verify_package.py --part code
-git status --short -- DT-SPM
-git diff --stat -- DT-SPM
-git add --all -- DT-SPM
-git diff --cached --stat -- DT-SPM
-git commit -m "Prepare DT-SPM R1 code and dataset download instructions" -- DT-SPM
-git push origin main
+python build_archives.py --manifests-only
+python verify_package.py --part code
+python -m unittest discover -s tests
 ```
 
-The staged changes include removal of the old `DT-SPM_data` files and replacement of the earlier notebooks and instructions. The R1 dataset is distributed through Drive. `.gitignore` excludes installed data, downloaded ZIPs, virtual environments and generated runs. If the repository already contains other staged work, review that work separately before committing.
+Without `--manifests-only`, `build_archives.py` also writes `DT-SPM_R2_code_and_data.zip`, the file of the Zenodo record, to `dist/`, which Git ignores. It holds the code files and the installed dataset, so install the dataset first; each dataset file is checked against `MANIFEST_data.sha256` before it goes into the ZIP. The code manifests list the code files only, whether or not the dataset is installed. The dataset manifest must not change. A new dataset needs a new archive, checksum, and version.
 
-The package preparation itself does not create a commit or push to GitHub. After uploading, record the actual commit with `git rev-parse HEAD`. Assign a release tag only when the version is final.
+## Commit
 
-## Upload through the GitHub website
+The repository holds several projects. Commit only the `DT-SPM` folder:
 
-Extract `DT-SPM_GitHub_R1_2026-09-30.zip`. It contains one `DT-SPM/` folder. Upload that folder's contents to the repository's existing `DT-SPM` directory, keeping the subfolders. Do not create an extra `DT-SPM/DT-SPM` level. Include `.gitignore`, which may be hidden in Finder.
+```bash
+git status --short -- DT-SPM
+git add -- DT-SPM
+git diff --cached --stat -- DT-SPM
+git commit -m "Describe the change" -- DT-SPM
+```
 
-Remove the superseded `DT-SPM_data/` folder and the old root-level `DT-SPM_full_digital_twin.ipynb`, `DT-SPM_reproduce_paper.ipynb` and `requirements.txt`. File upload through the website does not remove those older paths automatically. Updating from the local repository is preferable because its recorded deletions are included in the commit.
+## Check the public version
 
-## Check the uploaded version
-
-Download or clone the uploaded code into a fresh folder. Follow `README.md` to install the environment and run:
+Clone the repository into a new folder, follow `README.md`, and run:
 
 ```bash
 python verify_package.py --part code
@@ -40,15 +36,4 @@ python verify_package.py
 python run_reproduction.py --stage fd --run-dir runs/upload_check
 ```
 
-The Drive archive downloaded successfully during preparation and matched the recorded checksum. Recheck anonymous access if you change its sharing settings. For complete numerical validation, run all stages and then `compare_results.py`, as described in the README.
-
-If you edit code or documentation before uploading, refresh the code manifests and ZIP:
-
-```bash
-python build_archives.py
-python verify_package.py --part code
-```
-
-The ZIP is written to `dist/`, which is ignored by Git. The builder includes code and instructions only, even if the dataset is installed. It preserves the dataset manifest. Updating the dataset requires a new archive, checksum and version record.
-
-Confirm creator metadata and licences, then record the release tag or commit and any archive DOIs in the manuscript availability statements. The GitHub and Drive links are access locations; DOI deposition remains pending. `DEPOSITION_CHECKLIST.md` contains the remaining fields and suggested wording.
+For a complete numerical validation, run all stages and then `compare_results.py`, as described in the README. [DEPOSITION_CHECKLIST.md](DEPOSITION_CHECKLIST.md) lists the release tag, the DOI, and the licences.

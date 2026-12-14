@@ -1,6 +1,6 @@
 # Data accompanying the DT-SPM R1 analyses
 
-The package contains two probe–sample systems: an AlScN film and a calibration grating. File and variable names such as `Tap300`, `Multi75`, `cali_fd`, and `Qsafety` are retained from the analysis code. These labels do not resolve the probe-identity questions flagged in the manuscript; the instrument and probe descriptions remain subject to author confirmation.
+The package contains two probe–sample systems: an AlScN film and a calibration grating. File and variable names such as `Tap300`, `Multi75`, `cali_fd`, and `Qsafety` are retained from the analysis code. Both systems were measured on the same Asylum Research Jupiter AFM in amplitude-modulation mode with Tap300 cantilevers. "Multi-75" is an archive label for the calibration-grating dataset (Supplementary Table S7 of the paper).
 
 ## Measured data and processed libraries
 
@@ -64,4 +64,8 @@ The AlScN local controller fits originate from `Fit DT controller parameters to 
 
 Development diagnostics named `loss_*`, `demo_*`, `example_*`, `three_examples_json` and `clean_*` in the grating bundle are retained in the archived input but are outside the portable producer's manuscript-used array comparison. The bundle report lists this exclusion explicitly. The AlScN bundle producer assembles cached calibration/prediction records; rebuilding that bundle does not refit all upstream calibration objects.
 
-Unrelated PTO datasets, experimental branches, archive ZIP files, and the unused `260501-75kHz-grid2.npz` are excluded. The manuscript author contributions, conflict declaration, instrument model and probe identities require author confirmation. Code and data rights are recorded as pending in `RIGHTS_AND_RELEASE_STATUS.txt`.
+Unrelated PTO datasets, experimental branches, archive ZIP files, and the unused `260501-75kHz-grid2.npz` are excluded. The dataset is released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+
+## Versions
+
+`R2-2026-12-12` (`DT-SPM_R2_data_2026-12-12.zip`) replaces `R1-repro-2026-09-30` (`DT-SPM_R1_data_2026-09-30.zip`). It differs only in personal information, embedded image metadata and documentation. Local folder paths in three logs of `reference/revised/output/` are replaced by `<PROJECT_ROOT>` and `<HOME>`. Embedded metadata are removed from `output/pptx_assets/cantilever_render.png` and from four pictures inside `reference/revised/figures/DT-SPM_figures_rev1.pptx`. Their pixels are unchanged. This file and `metadata/data_record_draft.json` state the licence and the instrument. No array, raw file, model, figure or number has changed.

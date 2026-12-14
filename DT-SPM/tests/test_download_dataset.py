@@ -7,7 +7,7 @@ import unittest
 import zipfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from download_dataset import install_archive, read_manifest, sha256
+from download_dataset import download_archive, install_archive, read_manifest, sha256
 from build_archives import code_files
 
 
@@ -94,6 +94,21 @@ class DatasetInstallTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'symbolic link'):
             self.install()
         self.assertFalse((outside / 'raw.bin').exists())
+
+    def test_zenodo_source_uses_the_same_checks(self):
+        self.config.update(filename='dataset.zip', url='', zenodo_url=self.archive.as_uri())
+        path = download_archive(self.root, self.config, 'zenodo')
+        self.assertEqual(sha256(path), self.config['sha256'])
+        path.unlink()
+        self.config['sha256'] = '0' * 64
+        with self.assertRaisesRegex(ValueError, 'checksum mismatch'):
+            download_archive(self.root, self.config, 'zenodo')
+        self.assertEqual(list((self.root / 'downloads').iterdir()), [])
+
+    def test_missing_zenodo_address_is_reported(self):
+        self.config.update(filename='dataset.zip', url='', zenodo_url=None)
+        with self.assertRaisesRegex(ValueError, 'records no zenodo address'):
+            download_archive(self.root, self.config, 'zenodo')
 
     def test_archive_builder_excludes_installed_data(self):
         self.install()

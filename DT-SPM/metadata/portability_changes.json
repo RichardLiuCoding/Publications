@@ -17,7 +17,7 @@
   },
   {
     "path": "Fit DT controller parameters to experimental scans_v2.ipynb",
-    "change": "Cleared stored outputs; historical source retained for provenance."
+    "change": "Cleared stored outputs; historical source retained for provenance. R2: the two local project paths (cells 1 and 36) replaced by Path.cwd()."
   },
   {
     "path": "FD_calibration_Tap300_v2.ipynb",

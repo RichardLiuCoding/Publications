@@ -1,10 +1,11 @@
 {
-  "dataset_id": "R1-repro-2026-09-30",
+  "dataset_id": "R2-2026-12-12",
   "url": "https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing",
+  "zenodo_url": null,
   "google_drive_file_id": "1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce",
-  "filename": "DT-SPM_R1_data_2026-09-30.zip",
-  "bytes": 668283428,
-  "sha256": "0c8f3788aee370c07b29fa8d337efd8eb6d76c7a7b622f4088e48bec794748e5",
+  "filename": "DT-SPM_R2_data_2026-12-12.zip",
+  "bytes": 668163102,
+  "sha256": "8500a8e0b506b0d552da7a29cbd6882bbbca3811321863a5f6e38f9f94715fa6",
   "archive_root": "DT-SPM_R1",
-  "manifest_sha256": "aafd1b1644228f10eed8f6721244dddb02b4558e52a7677c6fc060de2b84400a"
+  "manifest_sha256": "35a969fef3676b629347c088b78728d526d8fd0402e21b13281d4c68d414f85f"
 }

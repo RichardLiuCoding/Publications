@@ -1,4 +1,4 @@
-"""R2 check of the nested cross-validation (Referee 1, comment 1).
+"""R2 check of the nested cross-validation.
 
 Re-runs the R1 benchmark code for the AlScN split schemes with counters around the scanner
 calibration (PhysicsPrior.run) and every inner grid search, without changing any R1 module, and

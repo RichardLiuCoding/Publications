@@ -63,11 +63,3 @@ for s in SCHEMES:
         rows.append(dict(scheme=s, model=k, max_error_nm=e[0], second_nm=e[1], third_nm=e[2], share_top3=e[:3].sum() / e.sum()))
 pd.DataFrame(rows).to_csv(OUT / "r2_largest_errors.csv", index=False)
 
-# software record of the R2 runs, compared with the R1 lock file
-import importlib.metadata as im, json, platform, sys
-lock = next(p for p in (ROOT / "revision_2026-09" / "environment" / "requirements-lock.txt", ROOT / "environment" / "requirements-lock.txt") if p.exists())
-want = dict(l.strip().split("==") for l in open(lock) if "==" in l and not l.startswith("#"))
-have = {k: im.version(k) for k in want}
-json.dump(dict(python=sys.version.split()[0], macos=platform.mac_ver()[0], machine=platform.machine(), packages_in_lock=len(want),
-               differences_from_lock={k: [want[k], have[k]] for k in want if want[k] != have[k]}, packages=have),
-          open(OUT / "r2_environment.json", "w"), indent=1)

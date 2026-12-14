@@ -92,8 +92,6 @@ for k in ("physics", "hybrid"):
     for s, i in (("fold", te), ("pooled", allidx)):
         rows.append(dict(setting="archive", condition=9, period_px=ref(9)[0], phase_px=ref(9)[1], model=k, scope=s, **score(a, i)))
 for name, (p, f), c in jobs:
-    if time.time() - t0 > 780:
-        print("time budget reached; remaining pairs not run:", name, p, f); break
     o = fold(te, wave(p, f))
     for k in o:
         full = arch[f"cv5__pred_{k}"].copy(); full[te] = o[k][te]
@@ -104,7 +102,7 @@ for name, (p, f), c in jobs:
     pd.DataFrame(rows).to_csv(OUT / "r2_grating_reference_check.csv", index=False)
 D = pd.DataFrame(rows)
 with pd.option_context("display.width", 250):
-    print(f"{time.time() - t0:.0f} s"); print(D[D.setting != "other training condition"].round(3).to_string(index=False))
+    print(D[D.setting != "other training condition"].round(3).to_string(index=False))
     o = D[D.setting == "other training condition"]
     print("other pairs, pooled, min and max:"); print(o[o.scope == "pooled"].groupby("model")[["Q_MAE", "Q_MedAE", "Q_P90AE", "line_median", "line_mean", "line_P90"]].agg(["min", "max"]).round(2).to_string())
 

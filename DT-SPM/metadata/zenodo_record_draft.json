@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "title": "Code and data for: Coupled Sample and Instrument Digital Twins for Predictive Amplitude-Modulation Atomic Force Microscopy",
+    "upload_type": "dataset",
+    "description": "<p>This record contains the code and data for the paper \"Coupled Sample and Instrument Digital Twins for Predictive Amplitude-Modulation Atomic Force Microscopy\" (Digital Discovery, manuscript DD-ART-07-2026-000467). The paper develops coupled sample and instrument digital twins for amplitude-modulation atomic force microscopy (AFM). A physics-informed encoder represents measured force–distance (FD) curves through physical descriptors, while a deterministic scanner and learned residual models predict scan response.</p><p>The file DT-SPM_R2_code_and_data.zip holds one folder, DT-SPM. It contains the analysis and figure scripts, the original source notebooks, scripts that rebuild both intermediate figure bundles, the environment records, file manifests, a verification report, and the dataset in place. The folder revision_2026-12 holds the scripts and output tables for the mean and 90th-percentile absolute errors and for the missed and false instability counts (Supplementary Note 6). The reproduction workflow uses Python 3.10.19 on CPU.</p><p>The dataset (version R2-2026-12-12) contains the raw scan and force–distance files, processed libraries, calibration records, intermediate data products, reference results, and split manifests for two systems measured on one Asylum Research Jupiter AFM with Tap300 cantilevers. The AlScN system has a grid of 5 scan speeds, 11 drive amplitudes, 8 setpoints, and 5 integral gains and a library of 30 approach curves. The calibration-grating system has 60 scan conditions and 15 FD curves. File names keep the archive labels: \"Tap300\" marks the AlScN dataset and \"Multi75\" or \"cali\" the grating dataset. DATA_README.md describes the arrays, units, and data lineage.</p><p>README.md explains installation, checksum verification, and reproduction. After extraction, verify_package.py checks every file against the SHA-256 manifests, and no download is needed. The code alone is on GitHub (see Related works), where download_dataset.py fetches the dataset as a separate ZIP, DT-SPM_R2_data_2026-12-12.zip.</p><p>Licences: the source code, meaning every Python file (.py) and every Jupyter notebook (.ipynb), is under the MIT License; the LICENSE file in the folder gives its text. All other files, including the data and the documentation, are under Creative Commons Attribution 4.0 International, the licence shown for this record.</p><p>The evaluation is retrospective. The AlScN FD library was acquired after the scan grid and is treated as an available calibration, so the tests do not establish a prospective acquisition sequence.</p>",
+    "creators": [
+      {
+        "name": "Liu, Yu",
+        "affiliation": "Department of Materials Science and Engineering, University of Tennessee, Knoxville, Tennessee, 37996, USA"
+      },
+      {
+        "name": "Slautin, Boris",
+        "affiliation": "Department of Materials Science and Engineering, University of Tennessee, Knoxville, Tennessee, 37996, USA"
+      },
+      {
+        "name": "Mercer, Ian",
+        "affiliation": "Materials Science and Engineering Department, Materials Research Institute, the Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+      },
+      {
+        "name": "Maria, Jon-Paul",
+        "affiliation": "Materials Science and Engineering Department, Materials Research Institute, the Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+      },
+      {
+        "name": "Kalinin, Sergei V.",
+        "affiliation": "Department of Materials Science and Engineering, University of Tennessee, Knoxville, Tennessee, 37996, USA"
+      }
+    ],
+    "keywords": [
+      "atomic force microscopy",
+      "amplitude-modulation AFM",
+      "digital twin",
+      "force–distance curves",
+      "AlScN",
+      "calibration grating",
+      "reproducibility"
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "version": "dt-spm-r2",
+    "language": "eng",
+    "publication_date": "PENDING",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/RichardLiuCoding/Publications/tree/dt-spm-r2/DT-SPM",
+        "relation": "isSupplementTo",
+        "resource_type": "software"
+      },
+      {
+        "identifier": "PENDING: article DOI, once assigned",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-article"
+      }
+    ],
+    "notes": "Funding: National Science Foundation Ceramics Program, NSF 2523284 (YL, BS, SVK); Department of Energy Energy Frontier Research Center (DOE EFRC) 3DFeM2 program, DE-SC0021118 (IM, JPM). Git commit of the code in this record: the one the release tag dt-spm-r2 points to."
+  }
+}

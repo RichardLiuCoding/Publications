@@ -1,19 +1,42 @@
 cff-version: 1.2.0
-message: "Please cite the manuscript and the final archived code/data versions once assigned. Creator metadata requires author confirmation."
-title: "DT-SPM R1: coupled sample and instrument digital twins for amplitude-modulation atomic force microscopy"
-type: software
-version: "R1-repro-2026-09-30"
+message: "Please cite the article and the archived version of this code and data."
+title: "Code and data for: Coupled Sample and Instrument Digital Twins for Predictive Amplitude-Modulation Atomic Force Microscopy"
+type: dataset
+version: "dt-spm-r2"
 authors:
-  - family-names: Liu
-    given-names: Yu
-  - family-names: Slautin
-    given-names: Boris
-  - family-names: Mercer
-    given-names: Ian
-  - family-names: Maria
-    given-names: Jon-Paul
-  - family-names: Kalinin
-    given-names: Sergei V.
+  - family-names: "Liu"
+    given-names: "Yu"
+    affiliation: "Department of Materials Science and Engineering, University of Tennessee, Knoxville, Tennessee, 37996, USA"
+  - family-names: "Slautin"
+    given-names: "Boris"
+    affiliation: "Department of Materials Science and Engineering, University of Tennessee, Knoxville, Tennessee, 37996, USA"
+  - family-names: "Mercer"
+    given-names: "Ian"
+    affiliation: "Materials Science and Engineering Department, Materials Research Institute, the Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+  - family-names: "Maria"
+    given-names: "Jon-Paul"
+    affiliation: "Materials Science and Engineering Department, Materials Research Institute, the Pennsylvania State University, University Park, Pennsylvania, 16802, USA"
+  - family-names: "Kalinin"
+    given-names: "Sergei V."
+    affiliation: "Department of Materials Science and Engineering, University of Tennessee, Knoxville, Tennessee, 37996, USA"
 repository-code: "https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM"
 url: "https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM"
-# Public release date, final tag/commit, licence and DOIs remain pending.
+doi: 10.5281/zenodo.25200872
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Coupled Sample and Instrument Digital Twins for Predictive Amplitude-Modulation Atomic Force Microscopy"
+  journal: "Digital Discovery"
+  authors:
+    - family-names: "Liu"
+      given-names: "Yu"
+    - family-names: "Slautin"
+      given-names: "Boris"
+    - family-names: "Mercer"
+      given-names: "Ian"
+    - family-names: "Maria"
+      given-names: "Jon-Paul"
+    - family-names: "Kalinin"
+      given-names: "Sergei V."

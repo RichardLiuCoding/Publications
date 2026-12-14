@@ -8,6 +8,7 @@ import os
 import stat
 import sys
 import tempfile
+import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
@@ -133,12 +134,30 @@ def install_archive(archive, root, config, entries):
     return len(missing)
 
 
-def download_archive(root, config):
+def fetch_zenodo(config, target):
+    with urllib.request.urlopen(config['zenodo_url'], timeout=60) as source, target.open('wb') as out:
+        for block in iter(lambda: source.read(1024 * 1024), b''):
+            out.write(block)
+
+
+def fetch_google_drive(config, target):
     try:
         import gdown
     except ImportError as exc:
-        raise ValueError('Install the pinned environment first, or download the ZIP in '
-                         'your browser and run: python download_dataset.py --archive PATH') from exc
+        raise ValueError('gdown is missing; install the pinned environment first') from exc
+    if gdown.download(id=config['google_drive_file_id'], output=str(target),
+                      quiet=False, use_cookies=False, resume=False) is None:
+        raise ValueError('Google Drive did not return the dataset ZIP')
+
+
+SOURCES = {'zenodo': ('zenodo_url', fetch_zenodo), 'google-drive': ('url', fetch_google_drive)}
+
+
+def download_archive(root, config, source='auto'):
+    """Fetch the ZIP from Zenodo (when its URL is recorded) or Google Drive; same checks for both."""
+    names = [n for n in (SOURCES if source == 'auto' else [source]) if config.get(SOURCES[n][0])]
+    if not names:
+        raise ValueError(f'dataset_config.json records no {source} address.')
     cache = root / 'downloads'
     cache.mkdir(exist_ok=True)
     archive = cache / config['filename']
@@ -147,25 +166,28 @@ def download_archive(root, config):
         return archive
     partial = archive.with_suffix('.zip.part')
     print(f'Downloading {config["filename"]} ({config["bytes"]:,} bytes)', flush=True)
-    try:
-        result = gdown.download(id=config['google_drive_file_id'], output=str(partial),
-                                quiet=False, use_cookies=False, resume=False)
-        if result is None or not partial.is_file():
-            raise ValueError('Google Drive did not return the dataset ZIP.')
-        check_archive(partial, config)
-        os.replace(partial, archive)
-    except Exception as exc:
-        if partial.exists():
-            partial.unlink()
-        raise ValueError(f'Download failed: {exc}\nDownload in a browser from '
-                         f'{config["url"]}\nThen run: python download_dataset.py '
-                         '--archive /path/to/DT-SPM_R1_data_2026-09-30.zip') from exc
-    return archive
+    errors = []
+    for name in names:
+        print(f'Source: {name}', flush=True)
+        try:
+            SOURCES[name][1](config, partial)
+            check_archive(partial, config)
+            os.replace(partial, archive)
+            return archive
+        except Exception as exc:
+            errors.append(f'{name}: {exc}')
+            if partial.exists():
+                partial.unlink()
+    raise ValueError('Download failed.\n' + '\n'.join(errors) + '\nDownload in a browser from ' +
+                     ' or '.join(config[SOURCES[n][0]] for n in names) +
+                     f'\nThen run: python download_dataset.py --archive /path/to/{config["filename"]}')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--archive', type=Path, help='Use a local ZIP instead of Google Drive.')
+    parser.add_argument('--archive', type=Path, help='Use a local ZIP instead of downloading.')
+    parser.add_argument('--source', choices=['auto', *SOURCES], default='auto',
+                        help='Download source (auto: Zenodo if recorded, then Google Drive).')
     parser.add_argument('--check', action='store_true', help='Verify installed data without downloading.')
     args = parser.parse_args()
     try:
@@ -182,7 +204,7 @@ def main():
         if not missing and args.archive is None:
             print(f'Dataset already installed: all {len(entries)} file checksums match.')
             return 0
-        archive = args.archive.expanduser().resolve() if args.archive else download_archive(ROOT, config)
+        archive = args.archive.expanduser().resolve() if args.archive else download_archive(ROOT, config, args.source)
         count = install_archive(archive, ROOT, config, entries)
         print(f'Dataset verified: {len(entries)} files; {count} installed. Archive SHA-256 matches.')
         return 0

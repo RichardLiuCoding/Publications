@@ -865,7 +865,12 @@
     "package_path": "reference/revised/output/log_step2cv_multi75.txt",
     "role": "reference_result",
     "sha256": "40319d86786b538ed5c652f2ac8f991e51a928a6f044cf71ea4d1f247415d69d",
-    "bytes": 21627
+    "bytes": 21627,
+    "r2_dataset_copy": {
+      "sha256": "9a7caceb8028cc11c4205d29da54459a806a6923b112a553b3e82c4317a4c1d6",
+      "bytes": 20051,
+      "change": "personal information removed in dataset R2-2026-12-12; see the dataset README"
+    }
   },
   {
     "source_path": "revision_2026-09/output/step2_cv_multi75.json",
@@ -879,7 +884,12 @@
     "package_path": "reference/revised/output/log_step2cv_tap300.txt",
     "role": "reference_result",
     "sha256": "4a31428ccc496a750aedbccbd9f2d848efb0ba93850fd1bce068b09c77b235fa",
-    "bytes": 19917
+    "bytes": 19917,
+    "r2_dataset_copy": {
+      "sha256": "7b3f388d3a4b8fdae9d11531ad9e2f0da730fcf50dc8dbd1e673e1b629b1b5cc",
+      "bytes": 18776,
+      "change": "personal information removed in dataset R2-2026-12-12; see the dataset README"
+    }
   },
   {
     "source_path": "revision_2026-09/output/tap300_learning_curve.csv",
@@ -935,7 +945,12 @@
     "package_path": "reference/revised/output/log_audit.txt",
     "role": "reference_result",
     "sha256": "01b946d7960f2a39c2b239f94d0288c4cdb07840b21db3d933b39da2dd33aaec",
-    "bytes": 14504
+    "bytes": 14504,
+    "r2_dataset_copy": {
+      "sha256": "af3d1f9b014af6c7f8ae3493a0be94776e348b918ef7d9187929c3b0d55f60e1",
+      "bytes": 13759,
+      "change": "personal information removed in dataset R2-2026-12-12; see the dataset README"
+    }
   },
   {
     "source_path": "revision_2026-09/output/mechanism_block5.json",
@@ -1362,7 +1377,12 @@
     "package_path": "reference/revised/figures/DT-SPM_figures_rev1.pptx",
     "role": "reference_figure",
     "sha256": "e309d675e62372dadd65ee39f10f39a9e6e5e870b2b37a3a3075c19a9640686a",
-    "bytes": 6595315
+    "bytes": 6595315,
+    "r2_dataset_copy": {
+      "sha256": "7599b680670db9d720eb5b43088da7345c8e20e8ab69353d18de835e250515f2",
+      "bytes": 6475105,
+      "change": "personal information and embedded image metadata removed in dataset R2-2026-12-12; see the dataset README"
+    }
   },
   {
     "source_path": "revision_2026-09/figures/FigS10_audit_regimes.png",
@@ -1624,8 +1644,8 @@
     "bytes": 162593
   },
   {
-    "source_path": "DT-SPM framework TRANSFER \u2014 Multi75 cali.ipynb",
-    "package_path": "DT-SPM framework TRANSFER \u2014 Multi75 cali.ipynb",
+    "source_path": "DT-SPM framework TRANSFER — Multi75 cali.ipynb",
+    "package_path": "DT-SPM framework TRANSFER — Multi75 cali.ipynb",
     "role": "notebook_source",
     "sha256": "8fc8da13a97d8e91bbcb4e4ff8ba47103bdb45d8fe2e69b468c016def9fe3f66",
     "bytes": 1022176
@@ -1844,8 +1864,8 @@
     "source_path": "codes/synthetic_scan_line_generator.py",
     "package_path": "codes/synthetic_scan_line_generator.py",
     "role": "support_code",
-    "sha256": "d94c7ebf249e119224f944a83f0b3c509de4101ad191e4b0e77c9def43dd5f59",
-    "bytes": 28267
+    "sha256": "d2c8fd8e07e48e1636986588e4beb15cc699bf86b0656386ec97f7f9571f4ea3",
+    "bytes": 28250
   },
   {
     "source_path": "output/fd_calibration_Tap300_v2_results.joblib",
@@ -1886,8 +1906,8 @@
     "source_path": "codes/_dt_plotkit.py",
     "package_path": "codes/_dt_plotkit.py",
     "role": "support_code",
-    "sha256": "4f63089eca5653c1dd6feaf4e5f40f802dffba0c0bd201a411227be76924c1a9",
-    "bytes": 7884
+    "sha256": "ea34376478e7295a5a07853a7ad41cd57cf4c8b0a0d5c49c5349590cba939b6a",
+    "bytes": 7834
   },
   {
     "source_path": "DT-SPM_colab/DT-SPM_data/output/pptx_assets/peakforce.png",
@@ -1901,7 +1921,12 @@
     "package_path": "output/pptx_assets/cantilever_render.png",
     "role": "figure_asset",
     "sha256": "feea961705ebdfa583aec7044d945e511660575f6b1accee73e3f53bc550d736",
-    "bytes": 1146872
+    "bytes": 1146872,
+    "r2_dataset_copy": {
+      "sha256": "d9b02c9d14be93aed280a09429e86dd44d0f0458a49010d170869b3e021c8aac",
+      "bytes": 1146366,
+      "change": "personal information removed in dataset R2-2026-12-12; see the dataset README"
+    }
   },
   {
     "source_path": "DT-SPM_colab/DT-SPM_data/output/pptx_assets/scanline_traceretrace.png",

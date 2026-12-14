@@ -30,7 +30,7 @@ The package includes all 17 images embedded in the current manuscript and SI and
 
 The clean installation reproduces the documented aespm/NumPy metadata conflict. No additional conflict is accepted by the installer. `environment/validation_pip_check.txt` records this fact; the environment is not described as passing an unqualified dependency check.
 
-The GitHub code is prepared locally. The linked dataset was downloaded from Google Drive and verified. Code/data licences, confirmed creator metadata, the final code release tag and commit, and code/data archive DOIs remain for author completion. The manuscript CRediT and conflict statements remain subject to author confirmation. Code upload and DOI deposition were not performed during preparation.
+The statements above describe the package as prepared on 30 September 2026. Two of them have changed since. The helper tests now number 11; the two added ones test the Zenodo download route. The FD libraries agree within 7.1e-15 (the AlScN drive vector), as the next section reports, rather than with zero difference in every field. The dataset checks above refer to `DT-SPM_R1_data_2026-09-30.zip`. On 12 December 2026 the dataset was rebuilt as `DT-SPM_R2_data_2026-12-12.zip`, with personal information and embedded image metadata removed from eight files and the measured data unchanged; its `DATA_README.md` lists the changes. It has been public on GitHub since commit `6ad93ed` (1 October 2026), and the R2 additions since commit `5166574`. The release tag, licences, and archive DOI are listed in `RIGHTS_AND_RELEASE_STATUS.txt`.
 
 ## GitHub package check, 30 September 2026
 

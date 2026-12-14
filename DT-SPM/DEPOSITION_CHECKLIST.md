@@ -1,17 +1,18 @@
-# Release identifiers and manuscript availability
+# Release identifiers
 
-Code destination: [GitHub](https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM). Dataset access: [Google Drive](https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing). The Drive ZIP was downloaded and verified during preparation. The revised code is prepared for upload; a final release tag, commit and code/data archive DOIs remain pending.
+| Item | Value |
+|---|---|
+| Code repository | https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM |
+| Release tag | dt-spm-r2 |
+| R2 analysis code public since commit | 516657423303f44cb4ad02ebeaf88cd6d8c855c7 |
+| Zenodo record DOI, this version | 10.5281/zenodo.25200872 |
+| Zenodo record DOI, all versions | shown on the Zenodo record after publication |
+| Zenodo file | DT-SPM_R2_code_and_data.zip (code and dataset; its SHA-256 is in the SHA256SUMS.txt file beside it on Zenodo) |
+| Dataset file on Google Drive | DT-SPM_R2_data_2026-12-12.zip, 668163102 bytes |
+| Dataset SHA-256 | 8500a8e0b506b0d552da7a29cbd6882bbbca3811321863a5f6e38f9f94715fa6 |
+| Code licence (`.py` and `.ipynb` files) | MIT |
+| Data and documentation licence (all other files) | CC-BY-4.0 |
 
-1. Upload the prepared code following `UPLOAD_INSTRUCTIONS.md`. Keep the dataset ZIP unchanged and retain public read access to the Drive file.
-2. Confirm the creator list, affiliations, ORCIDs, funding metadata, code licence and data licence. Confirm the manuscript's CRediT, conflict, instrument and probe statements separately.
-3. Record the uploaded code commit and, when assigned, the release tag. `R1-repro-2026-09-30` identifies the prepared reproducibility package; it is not an existing Git release.
-4. If depositing in a DOI archive, deposit the final code and dataset versions and link the records to each other. Record version-specific DOIs. Verify downloaded copies against their manifests.
-5. Enter the same access links and final code identifier in both Data Availability Statements. Add code/data DOIs once assigned, and update the response letter's pending-deposition sentence to match the actual release status.
+The version DOI identifies these exact files. The DOI for all versions always leads to the newest version of the record.
 
-Suggested wording after the revised code is uploaded:
-
-> The code for the revised analyses is available at https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM (commit [FINAL COMMIT]; release [TAG, IF ASSIGNED]). The measured scan and force–distance data, processed libraries, calibration records, reference outputs, split manifests and verification reports are available at https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing. The code includes the recorded revised-analysis environment, a pinned validation environment, scripts for reconstructing the intermediate bundles, numerical comparison reports and SHA-256 file manifests. The README describes the required calibration inputs and the tested reproduction workflow. Persistent code and data archive DOIs are [PENDING / INSERT ASSIGNED DOIs].
-
-Replace bracketed fields with confirmed information before using this wording. Keep the pending-deposition qualification until the archive records exist. The GitHub and Drive links do not establish a DOI deposition.
-
-`metadata/code_record_draft.json` contains editable code metadata. The dataset's `metadata/data_record_draft.json` retains the draft metadata that was packaged in the fixed ZIP. `metadata/hosting.json` records the current access plan without changing that archive. Creator, licence and DOI fields remain author decisions.
+The metadata of this release are in `CITATION.cff`, `metadata/zenodo_record_draft.json`, and `metadata/hosting.json`. The dataset replaces `DT-SPM_R1_data_2026-09-30.zip` (`R1-repro-2026-09-30`). Its `DATA_README.md` lists the eight files that changed; no measured value changed.

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Refresh code checksums and build a code-only ZIP for Publications/DT-SPM.
+"""Refresh code checksums and build the Zenodo ZIP of Publications/DT-SPM.
 
-The dataset manifest and dataset ZIP remain fixed. This command never uploads.
+The ZIP holds the code files and the installed dataset; install the dataset first
+with download_dataset.py, or use --manifests-only. The manifests describe the code
+files only. The dataset manifest and dataset ZIP remain fixed. This command never uploads.
 """
 from pathlib import Path
 import argparse
@@ -16,6 +18,7 @@ IGNORE = {'__pycache__', '.ipynb_checkpoints', '.git', '.venv'}
 DATA_METADATA = {'array_inventory.json', 'data_record_draft.json',
                  'figure_sources.csv', 'submission_tables.json'}
 GENERATED = {'MANIFEST.sha256', 'MANIFEST_code.sha256', 'metadata/package_file_list.csv'}
+ARCHIVE = 'DT-SPM_R2_code_and_data.zip'
 
 
 def sha(path):
@@ -32,7 +35,7 @@ def code_files(root):
         if item.is_symlink():
             continue
         if item.is_file() and (item.suffix in {'.py', '.md', '.txt', '.cff', '.json', '.ipynb'}
-                               or item.name in {'.gitignore', 'MANIFEST_data.sha256'}):
+                               or item.name in {'.gitignore', 'LICENSE', 'MANIFEST_data.sha256'}):
             result.append(item)
         elif item.is_dir() and item.name in CODE_DIRS:
             for path in item.rglob('*'):
@@ -77,13 +80,18 @@ def main():
     if args.manifests_only:
         print(f'Checksums written: {len(entries)} code files, {len(data)} dataset files.')
         return
+    dataset = [ROOT / name for name in data if name not in entries]
+    absent = [p for p in dataset if not p.is_file() or p.is_symlink() or sha(p) != data[p.relative_to(ROOT).as_posix()]]
+    if absent:
+        raise ValueError(f'{len(absent)} dataset files are missing or differ. Install the dataset with '
+                         'download_dataset.py, or use --manifests-only.')
     args.out_dir.mkdir(parents=True, exist_ok=True)
-    target = args.out_dir / 'DT-SPM_GitHub_R2.zip'
-    files += [ROOT / 'MANIFEST_code.sha256', ROOT / 'MANIFEST.sha256']
+    target = args.out_dir / ARCHIVE
+    files += [ROOT / 'MANIFEST_code.sha256', ROOT / 'MANIFEST.sha256'] + dataset
     with zipfile.ZipFile(target, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=6) as archive:
         for path in sorted(files):
             info = zipfile.ZipInfo('DT-SPM/' + path.relative_to(ROOT).as_posix(),
-                                   date_time=(2026, 9, 30, 0, 0, 0))
+                                   date_time=(2026, 12, 12, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, path.read_bytes())
@@ -92,7 +100,7 @@ def main():
         if failed:
             raise ValueError(f'ZIP integrity failure: {failed}')
     record = {'file': target.name, 'bytes': target.stat().st_size, 'sha256': sha(target),
-              'files': len(files), 'archive_root': 'DT-SPM',
+              'files': len(files), 'dataset_files': len(dataset), 'archive_root': 'DT-SPM',
               'dataset_url': config['url'], 'dataset_sha256': config['sha256']}
     (args.out_dir / 'SHA256SUMS.txt').write_text(f'{record["sha256"]}  {target.name}\n')
     (args.out_dir / 'archive_inventory.json').write_text(json.dumps(record, indent=2) + '\n')

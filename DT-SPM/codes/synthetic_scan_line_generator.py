@@ -11,8 +11,6 @@ distribution matches a full height map, then test them with either:
 The purpose is to avoid estimating the exact ground-truth line profile. Instead,
 you generate statistically matched scan excitations and compare simulated scan
 statistics with experimental scan statistics.
-
-Author: ChatGPT
 """
 
 from __future__ import annotations

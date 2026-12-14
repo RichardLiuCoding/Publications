@@ -1,13 +1,15 @@
 {
-  "package_id": "R1-repro-2026-09-30",
-  "packaging_date": "2026-09-30",
   "code_url": "https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM",
+  "code_release_tag": "dt-spm-r2",
+  "r2_code_public_since_commit": "516657423303f44cb4ad02ebeaf88cd6d8c855c7",
+  "zenodo_doi": "10.5281/zenodo.25200872",
+  "zenodo_concept_doi": null,
+  "zenodo_file": "DT-SPM_R2_code_and_data.zip",
+  "code_license": "MIT",
+  "data_license": "CC-BY-4.0",
+  "license_scope": "code licence: .py and .ipynb files; data licence: all other files",
+  "dataset_package_id": "R2-2026-12-12",
   "dataset_url": "https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing",
   "dataset_configuration": "dataset_config.json",
-  "dataset_access_check": "Downloaded without account cookies and verified on 2026-09-30",
-  "code_publication_status": "Prepared locally; no commit or push performed",
-  "release_tag": null,
-  "commit": null,
-  "code_doi": null,
-  "data_doi": null
+  "dataset_access_check": "Google Drive copy downloaded without account cookies and verified on 2026-09-30"
 }

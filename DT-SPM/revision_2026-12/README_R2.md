@@ -1,6 +1,6 @@
 # R2 additions (December 2026)
 
-These files add the metrics requested by Referee 1 in the second round. The R1 scripts and reference outputs are unchanged.
+These files add the metrics requested during peer review. The R1 scripts and reference outputs are unchanged.
 `rv_r2_metrics.py` refits nothing: it reads the archived R1 held-out predictions, checks that it recovers every R1 summary
 value (500 AlScN and 36 grating values, relative tolerance 1e-9), and then computes the new quantities.
 
@@ -14,27 +14,28 @@ value (500 AlScN and 36 grating values, relative tolerance 1e-9), and then compu
 | Note 6, location of the unstable conditions and largest errors | `codes/rv_r2_diagnostics.py` | `output/r2_unstable_conditions.csv`, `r2_largest_errors.csv`, `log_r2_diagnostics.txt` |
 | Note 6, paired bootstrap intervals | `codes/rv_r2_paired_mae.py` | `output/r2_paired_vs_gbm_ctrl.csv` |
 | Methods and Note 2, inner cross-validation; Note 6, rerun statement | `codes/rv_r2_inner_cv_check.py` (about 5 min) | `output/r2_inner_cv_check.json`, `r2_rerun_vs_saved.csv` |
-| Software versions of the R2 runs | `codes/rv_r2_diagnostics.py` | `output/r2_environment.json` |
+| Software of the machine that ran R2 (not meant to be rerun) | `codes/rv_r2_environment.py` | `output/r2_environment.json` |
 | Note 6, agreement between reruns | `codes/rv_r2_rerun_control.py` (about 4 min per run), `codes/rv_r2_rerun_compare.py` | `output/reruns/`, `output/r2_rerun_control_*.csv` |
 | Note 6, "the comparisons stated in the main text also hold" | `codes/rv_r2_rerun_claims.py` | `output/r2_rerun_claims.csv` |
-| Methods, Step 3a; Note 3; Table S1, grating reference condition | `codes/rv_r2_grating_reference_check.py` (under 1 min) | `output/r2_grating_reference_*.csv`, `.json` |
+| Methods, Step 3a; Note 3; Table S1, grating reference condition | `codes/rv_r2_grating_reference_check.py` (about 20 s) | `output/r2_grating_reference_*.csv`, `.json` |
 | Note 6, scanner sensitivity | `codes/rv_r2_scanner_sensitivity.py` (about 1 min) | `output/r2_scanner_sensitivity.csv` |
 
 Not used in the manuscript: `r2_threshold_sensitivity.csv` (counts at 10 to 200 nm).
 
-Run from `revision_2026-12/codes` in the R1 environment, with the R1 dataset installed:
+Run from `revision_2026-12/codes` in the pinned environment of `README.md`, with the dataset installed. The scripts overwrite the files in
+`output/`. To compare a rerun with the shipped files, copy `output/` first. `verify_package.py` reports any shipped file that changed.
 
 ```bash
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
-python rv_r2_metrics.py
-python rv_r2_diagnostics.py
+python rv_r2_metrics.py > ../output/log_r2_metrics.txt
+python rv_r2_diagnostics.py > ../output/log_r2_diagnostics.txt
 python rv_r2_paired_mae.py
-python rv_r2_inner_cv_check.py
+python rv_r2_inner_cv_check.py > ../output/log_r2_inner_cv_check.txt
 python rv_r2_scanner_sensitivity.py
 for r in runA runB runC; do python rv_r2_rerun_control.py $r; done
 python rv_r2_rerun_compare.py
 python rv_r2_rerun_claims.py
-python rv_r2_grating_reference_check.py
+python rv_r2_grating_reference_check.py > ../output/log_r2_grating_reference_check.txt
 ```
 
 An unstable condition has Q_align > 50 nm, the runaway threshold of the manuscript (`INSTABILITY_DEFINITION.md`).

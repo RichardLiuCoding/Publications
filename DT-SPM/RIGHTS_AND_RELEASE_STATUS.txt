@@ -1,19 +1,22 @@
-Prepared package: R1-repro-2026-09-30
-GitHub packaging date: 2026-09-30
-Code destination: https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM
-Code upload status: prepared locally; no commit or push performed.
-Dataset access: https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing
-Dataset access check: downloaded and SHA-256 verified on 2026-09-30.
-Code licence: author decision pending.
-Data licence: author decision pending.
-Final code release tag and commit: pending.
-Code archive DOI: pending.
-Data archive DOI: pending.
-Creators, ORCIDs, affiliations and funding metadata: author confirmation pending.
-Manuscript CRediT and conflict statements: author confirmation pending.
-Instrument model and probe identities: author confirmation pending.
+DT-SPM code and data, R2
+Code repository: https://github.com/RichardLiuCoding/Publications/tree/main/DT-SPM
+Release tag: dt-spm-r2
+R2 analysis code public since commit: 516657423303f44cb4ad02ebeaf88cd6d8c855c7 (the tagged commit adds the licence and the DOI)
+Zenodo record DOI (this version): 10.5281/zenodo.25200872
+Zenodo file: DT-SPM_R2_code_and_data.zip (this folder with the dataset installed)
+Dataset alone: DT-SPM_R2_data_2026-12-12.zip (version R2-2026-12-12), at https://drive.google.com/file/d/1ckGptfEbkKzbnl_eHDzDHCAU6Hjbhyce/view?usp=sharing
+Code licence: MIT License (MIT), https://opensource.org/license/mit
+Data and documentation licence: Creative Commons Attribution 4.0 International (CC-BY-4.0), https://creativecommons.org/licenses/by/4.0/
+Copyright holder named in LICENSE: The Authors
 
-This file records unresolved release fields. It does not grant a new licence or
-change any existing rights in the authors' work or third-party dependencies.
-Python dependencies are installed from their distributions and retain their
-own licences; their package code is not redistributed here.
+The code licence covers the source code: every Python file (.py) and every Jupyter
+notebook (.ipynb). The data and documentation licence covers every other file: the
+dataset files listed in MANIFEST_data.sha256, the result tables and the documentation.
+The Zenodo record names CC-BY-4.0 as its licence because the deposit takes
+one licence; the files in its ZIP keep the split above.
+
+A commit cannot contain its own hash. The commit of this release is the one the tag
+points to, and it is listed on the Zenodo record.
+
+Python dependencies are installed from their distributions and retain their own
+licences. Their package code is not redistributed here.

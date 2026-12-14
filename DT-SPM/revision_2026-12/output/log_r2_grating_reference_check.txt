@@ -21,7 +21,6 @@ condition 9: (64, 53) | primary: 0 (63, 7) Q_align 6.52 nm | distinct training p
         64        47     2    3
         64        48     4   13
         64        49     4   14
-18 s
                                     setting  condition  period_px  phase_px   model  scope  Q_MAE  Q_MedAE  Q_P90AE  line_median  line_mean  line_P90
                                     archive          9         64        53 physics   fold 13.365    3.678   24.979       48.329     48.680    53.469
                                     archive          9         64        53 physics pooled 10.103    6.097   17.107       49.056     50.574    54.363

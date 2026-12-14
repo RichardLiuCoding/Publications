@@ -1,7 +1,7 @@
 """Reusable toolkit for professional workflow and neural-network figures.
 
 Encodes the design rules distilled from Nature Machine Intelligence / CVPR / NeurIPS
-figure practice (see .claude/skills/workflow-nn-figures/SKILL.md):
+figure practice:
   - 5-7 components per view; one abstraction level per view
   - light rounded "zone" backgrounds group stages; consistent left-to-right flow
   - every block has explicit in/out arrows; tensor SHAPES annotate the edges
